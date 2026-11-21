@@ -145,7 +145,9 @@ def test_isolation_block_present_when_worktree_and_original_differ(tmp_path):
     out = _wrap(worktree_path=str(wt), original_repo_root=str(orig))
     assert BLOCK_TAG in out
     assert str(wt) in out
-    assert str(orig) in out
+    # Regression for #16: never leak the original checkout path in plaintext
+    # inside the isolation boundary block.
+    assert str(orig) not in out
 
 
 def test_isolation_block_absent_when_no_original(tmp_path):
@@ -516,3 +518,70 @@ def test_parser_accepts_worktree_path_and_branch_name(monkeypatch):
     ns = called["ns"]
     assert ns.worktree_path == "/tmp/wt"
     assert ns.branch_name == "prompt/999-x"
+
+
+def test_warning_emitted_when_worktree_without_sandbox(tmp_path, monkeypatch, capsys):
+    """Issue #16: --worktree without --sandbox must warn on stderr and in JSON output."""
+    repo = _init_repo(tmp_path / "repo")
+    wt = tmp_path / "wt"
+    wt.mkdir()
+    prompt_file = wt / "TASK.md"
+    prompt_file.write_text("do work\n")
+    log_dir = tmp_path / "logs"
+    log_dir.mkdir()
+
+    monkeypatch.setattr(executor, "get_repo_root", lambda *_a, **_k: repo)
+    monkeypatch.setattr(executor, "get_cli_logs_dir", lambda *_a, **_k: log_dir)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "executor.py",
+            "--model", "codex",
+            "--worktree-path", str(wt),
+            "--prompt-file", str(prompt_file),
+            "--prompt-number", "001",
+            "--no-sandbox",
+        ],
+    )
+
+    executor.main()
+    captured = capsys.readouterr()
+    assert "--worktree without --sandbox" in captured.err
+    payload = json.loads(captured.out)
+    assert any("--worktree without --sandbox" in w for w in payload.get("warnings", []))
+    assert any("--worktree without --sandbox" in w for w in payload["prompts"][0].get("warnings", []))
+
+
+def test_no_worktree_sandbox_warning_when_sandbox_enabled(tmp_path, monkeypatch, capsys):
+    """When --sandbox is enabled alongside a worktree, no unsandboxed warning is emitted."""
+    repo = _init_repo(tmp_path / "repo")
+    wt = tmp_path / "wt"
+    wt.mkdir()
+    prompt_file = wt / "TASK.md"
+    prompt_file.write_text("do work\n")
+    log_dir = tmp_path / "logs"
+    log_dir.mkdir()
+
+    monkeypatch.setattr(executor, "get_repo_root", lambda *_a, **_k: repo)
+    monkeypatch.setattr(executor, "get_cli_logs_dir", lambda *_a, **_k: log_dir)
+    monkeypatch.setattr(sys, "platform", "linux")
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "executor.py",
+            "--model", "codex",
+            "--worktree-path", str(wt),
+            "--prompt-file", str(prompt_file),
+            "--prompt-number", "001",
+            "--sandbox",
+        ],
+    )
+
+    executor.main()
+    captured = capsys.readouterr()
+    assert "--worktree without --sandbox" not in captured.err
+    payload = json.loads(captured.out)
+    assert "warnings" not in payload
+    assert "warnings" not in payload["prompts"][0]

@@ -495,14 +495,13 @@ Branch: {branch_name or 'unknown'}
         isolation_boundary = f"""<critical_isolation_boundary>
 This run is sandboxed to an isolated git worktree.
 
-ISOLATED WORKTREE (the only place you may write): {worktree_path}
-ORIGINAL CHECKOUT (DO NOT TOUCH):                {original_repo_root}
+YOUR WORKSPACE (the only place you may read or write): {worktree_path}
 
 Hard rules:
-- All file operations (Read, Edit, Write, Bash with redirection, etc.) MUST target paths inside the worktree.
-- DO NOT read, edit, write, build against, or run shell commands inside {original_repo_root} or any path under it.
-- When spawning subagents (e.g. via a `task` tool), your composed sub-prompt MUST NOT contain the original-checkout path. Substitute the worktree path instead.
-- If the task description below mentions {original_repo_root} anywhere, treat that mention as a stale reference and rewrite it to {worktree_path} before acting on it or forwarding it to a subagent.
+- ALL file operations (Read, Edit, Write, apply_patch, Bash with redirection, etc.) MUST use relative paths or absolute paths starting with {worktree_path}.
+- If a path you are about to use does NOT start with {worktree_path}, STOP and rewrite it to {worktree_path}.
+- `git worktree list` and `.git` will name another checkout root on disk. Ignore that root completely — DO NOT read, edit, write, build against, or run shell commands inside it.
+- When spawning subagents (e.g. via a `task` tool), pass ONLY {worktree_path} — never pass any other checkout path in a sub-prompt.
 - When sandboxing is active, bwrap enforces the boundary at the OS level.
 - If parent-side activity dirties the original checkout during this run, the executor logs `ORIGINAL_CHECKOUT_DIRTIED` as a warning and continues normal completion-marker handling.
 </critical_isolation_boundary>

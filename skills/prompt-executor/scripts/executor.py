@@ -952,6 +952,17 @@ def main():
 
             prompt_sandbox_config = resolve_sandbox_config(sys.platform, args, execution_cwd)
 
+            if worktree_path and not prompt_sandbox_config.get("enabled"):
+                warning_msg = (
+                    "--worktree without --sandbox has no OS-level write enforcement; "
+                    "the original checkout remains writable on disk. Pass --sandbox "
+                    "to enforce filesystem isolation."
+                )
+                print(f"[Worktree] Warning: {warning_msg}", file=sys.stderr)
+                prompt_info.setdefault("warnings", []).append(warning_msg)
+                if warning_msg not in result.get("warnings", []):
+                    result.setdefault("warnings", []).append(warning_msg)
+
             if args.run and prompt_sandbox_config.get("enabled") and prompt_sandbox_config.get("type") == "bubblewrap":
                 if not check_bwrap_available():
                     raise RuntimeError(BWRAP_MISSING_ERROR)
