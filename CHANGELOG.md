@@ -2,6 +2,12 @@
 
 All notable changes to daplug are documented here.
 
+## [0.40.22] - 2026-12-10
+
+### Fixed
+- **Worktree isolation boundary no longer leaks the original checkout path and warns without `--sandbox`** (#16) — removes the plaintext `original_repo_root` path from `<critical_isolation_boundary>` in `loop.py` so delegated models are never handed the main checkout path, and emits a stderr warning plus `warnings[]` entries in executor JSON output whenever `--worktree` runs without `--sandbox`.
+- **Verification loops abort immediately on fatal CLI launch and argument errors** (#29) — `run_cli_foreground` now detects child CLI flag/parser errors (clap `unexpected argument`/`cannot be used with`, argparse/getopt unknown flags, bwrap startup failures) and missing-binary exits (`126`/`127`), halting retries immediately and propagating non-zero exit status through `raise_on_execution_error`.
+
 ## [0.40.19] - 2026-11-13
 
 ### Added
