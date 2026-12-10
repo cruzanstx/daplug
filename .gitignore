@@ -30,6 +30,7 @@ Thumbs.db
 .worktrees/
 fix_run_prompt_opencode.md
 opencode_web_backup.json
+run-sprint.sh
 
 # Local agent runtime state
 .sisyphus/
