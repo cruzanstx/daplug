@@ -16,7 +16,7 @@
 - `sol` - OpenAI GPT-6.2 Sol (latest frontier agentic coding model)
 - `terra` - OpenAI GPT-5.6 Terra (balanced everyday agentic coding)
 - `luna` - OpenAI GPT-6 Luna (fast and affordable agentic coding)
-- `astra` - OpenAI GPT-6.2 Astra (account-gated, direct shorthand)
+- `astra` - OpenAI GPT-6.3 Astra (account-gated, direct shorthand)
 - `gpt54` - OpenAI GPT-5.4 (direct shorthand)
 - `gpt54-high` - OpenAI GPT-5.4 with high reasoning effort
 - `gpt54-xhigh` - OpenAI GPT-5.4 with xhigh reasoning

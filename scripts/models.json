@@ -587,8 +587,8 @@
     },
     {
       "name": "astra",
-      "display": "astra (GPT-6.2 Astra, direct shorthand)",
-      "model_id": "openai:gpt-6.2-astra",
+      "display": "astra (GPT-6.3 Astra, direct shorthand)",
+      "model_id": "openai:gpt-6.3-astra",
       "default_cli": "codex",
       "supports_codex_reasoning": true,
       "codex_profile": null,
@@ -602,7 +602,7 @@
         "exec",
         "--approve-for-me",
         "-m",
-        "gpt-6.2-astra",
+        "gpt-6.3-astra",
         "-c",
         "daybreak=false"
       ],
@@ -617,15 +617,15 @@
       "docs": {
         "family": "OpenAI Codex",
         "cli_label": "codex",
-        "actual_model": "gpt-6.2-astra",
-        "option_description": "OpenAI GPT-6.2 Astra (account-gated, direct shorthand)",
-        "reference_cli": "codex exec --approve-for-me -m gpt-6.2-astra -c daybreak=false",
-        "reference_description": "GPT-6.2 Astra coding",
+        "actual_model": "gpt-6.3-astra",
+        "option_description": "OpenAI GPT-6.3 Astra (account-gated, direct shorthand)",
+        "reference_cli": "codex exec --approve-for-me -m gpt-6.3-astra -c daybreak=false",
+        "reference_description": "GPT-6.3 Astra coding",
         "readme_section": "OpenAI",
-        "readme_model": "gpt-6.2-astra",
-        "best_for": "GPT-6.2 Astra coding",
-        "prompt_description": "OpenAI GPT-6.2 Astra (account-gated, direct shorthand)",
-        "menu_note": "gpt-6.2-astra explicit shorthand",
+        "readme_model": "gpt-6.3-astra",
+        "best_for": "GPT-6.3 Astra coding",
+        "prompt_description": "OpenAI GPT-6.3 Astra (account-gated, direct shorthand)",
+        "menu_note": "gpt-6.3-astra explicit shorthand",
         "include_in_prompt_guides": true
       }
     },

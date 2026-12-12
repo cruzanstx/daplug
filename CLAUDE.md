@@ -171,7 +171,7 @@ Location: `{git_root}/prompts/` (active) and `{git_root}/prompts/completed/` (ar
 | `sol` | codex | gpt-6.2-sol |
 | `terra` | codex | gpt-5.6-terra |
 | `luna` | codex | gpt-6-luna |
-| `astra` | codex | gpt-6.2-astra |
+| `astra` | codex | gpt-6.3-astra |
 | `gpt54` | codex | gpt-5.4 |
 | `gpt54-high` | codex | gpt-5.4 (high reasoning) |
 | `gpt54-xhigh` | codex | gpt-5.4 (xhigh reasoning) |

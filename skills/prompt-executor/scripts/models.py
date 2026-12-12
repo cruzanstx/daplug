@@ -446,8 +446,8 @@ def _build_codex_command(
         stripped = _strip_provider_prefix(model_id)
         if stripped and stripped != "gpt-5.5":
             cmd.extend(["-m", stripped])
-        # gpt-6.2 tiers reject Codex's Daybreak mode ("Daybreak is unavailable for model").
-        if stripped.startswith("gpt-6.2-"):
+        # gpt-6.2/6.3 tiers reject Codex's Daybreak mode ("Daybreak is unavailable for model").
+        if stripped.startswith(("gpt-6.2-", "gpt-6.3-")):
             cmd.extend(["-c", "daybreak=false"])
 
     if variant:

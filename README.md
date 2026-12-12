@@ -690,7 +690,7 @@ These tables are generated from `scripts/models.json`.
 | `sol` | gpt-6.2-sol | Hardest agentic coding tasks |
 | `terra` | gpt-5.6-terra | Balanced everyday coding (codex default) |
 | `luna` | gpt-6-luna | Fast, cost-efficient coding |
-| `astra` | gpt-6.2-astra | GPT-6.2 Astra coding |
+| `astra` | gpt-6.3-astra | GPT-6.3 Astra coding |
 | `gpt54` | gpt-5.4 | Explicit GPT-5.4 shorthand |
 | `gpt54-high` | gpt-5.4 | Deep reasoning with GPT-5.4 |
 | `gpt54-xhigh` | gpt-5.4 | Maximum reasoning with GPT-5.4 |
