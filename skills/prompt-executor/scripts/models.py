@@ -646,9 +646,9 @@ def get_cli_info(
         else MODEL_ALIAS_DEFAULT_VARIANT.get(model)
     )
 
-    if model == "syn-glm53" and effective_variant:
+    if model in {"syn-glm53", "syn-ergo", "syn-qwen38", "syn-inkling"} and effective_variant:
         raise ValueError(
-            f"--variant {effective_variant} is not supported with --model syn-glm53 yet. "
+            f"--variant {effective_variant} is not supported with --model {model} yet. "
             "Omit --variant to use the provider default; OpenCode reasoning overrides are unverified."
         )
 

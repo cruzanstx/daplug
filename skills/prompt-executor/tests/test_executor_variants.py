@@ -64,12 +64,18 @@ SYNTHETIC_MODELS = {
     "synthetic": ("synthetic:syn:large:text", "synthetic/syn:large:text"),
     "syn-flash": ("synthetic:syn:small:text", "synthetic/syn:small:text"),
     "syn-kimi": ("synthetic:syn:large:vision", "synthetic/syn:large:vision"),
-    "syn-kimi3": ("synthetic:hf:moonshotai/Kimi-K3", "synthetic/hf:moonshotai/Kimi-K3"),
     "syn-qwen": ("synthetic:syn:small:vision", "synthetic/syn:small:vision"),
-    "syn-minimax": ("synthetic:hf:MiniMaxAI/MiniMax-M3", "synthetic/hf:MiniMaxAI/MiniMax-M3"),
-    "syn-nemotron": (
-        "synthetic:hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
-        "synthetic/hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "syn-qwen38": (
+        "synthetic:hf:Qwen/Qwen3.8-27B",
+        "synthetic/hf:Qwen/Qwen3.8-27B",
+    ),
+    "syn-inkling": (
+        "synthetic:hf:thinkingmachines/Inkling-2-Mini",
+        "synthetic/hf:thinkingmachines/Inkling-2-Mini",
+    ),
+    "syn-ergo": (
+        "synthetic:hf:Amazon-FMR/Ergo",
+        "synthetic/hf:Amazon-FMR/Ergo",
     ),
     "syn-glm53": (
         "synthetic:hf:zai-org/GLM-5.3",
@@ -80,12 +86,12 @@ SYNTHETIC_MODELS = {
         "synthetic/hf:zai-org/GLM-5.3-Flash",
     ),
     "syn-ds41-flash": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
     ),
     "deepseek": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
     ),
 }
 
@@ -127,7 +133,7 @@ def test_deepseek_shorthands_build_opencode_commands(no_router, tmp_path, monkey
         "--format",
         "json",
         "-m",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "--pure",
         "--agent",
         "build",
@@ -135,7 +141,7 @@ def test_deepseek_shorthands_build_opencode_commands(no_router, tmp_path, monkey
     for shorthand in ("syn-ds41-flash", "deepseek"):
         info = executor.get_cli_info(shorthand, repo_root=tmp_path)
         assert info["selected_cli"] == "opencode", shorthand
-        assert info["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash", shorthand
+        assert info["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017", shorthand
         assert info["command"] == expected_command, shorthand
         assert info["stdin_mode"] == "arg", shorthand
 
@@ -152,7 +158,7 @@ def test_deepseek_shorthands_insert_variant_before_pure(no_router, tmp_path, mon
                 "--format",
                 "json",
                 "-m",
-                "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+                "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
                 "--variant",
                 variant,
                 "--pure",
@@ -700,10 +706,10 @@ EXPECTED_MODEL_KEYS = [
     "synthetic",
     "syn-flash",
     "syn-kimi",
-    "syn-kimi3",
     "syn-qwen",
-    "syn-minimax",
-    "syn-nemotron",
+    "syn-qwen38",
+    "syn-inkling",
+    "syn-ergo",
     "syn-glm53",
     "syn-glm53-flash",
     "syn-ds41-flash",
@@ -832,9 +838,10 @@ def test_syn_glm53_generates_synthetic_opencode_command(no_router, tmp_path, mon
     flash = executor.get_cli_info("syn-glm53-flash", repo_root=tmp_path)
     assert flash["model_id"] == "synthetic:hf:zai-org/GLM-5.3-Flash"
 
+@pytest.mark.parametrize("shorthand", ["syn-glm53", "syn-ergo", "syn-qwen38", "syn-inkling"])
 
 @pytest.mark.parametrize("variant", ["low", "medium", "high", "xhigh", "max"])
-def test_syn_glm53_rejects_unverified_reasoning_overrides(no_router, tmp_path, monkeypatch, variant):
+def test_synthetic_rejects_unverified_reasoning_overrides(no_router, tmp_path, monkeypatch, shorthand, variant):
     monkeypatch.setenv("SYNTHETIC_API_KEY", "test-key")
     with pytest.raises(ValueError, match="[Uu]nsupported|not supported"):
         executor.get_cli_info("syn-glm53", repo_root=tmp_path, variant=variant)

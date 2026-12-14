@@ -77,17 +77,17 @@ All available models for /daplug:run-prompt --model:
 - `opencode` - OpenCode runner with Z.AI GLM-4.7
 
 **Synthetic Models:** (check request quota from `/v2/quotas`; requires `SYNTHETIC_API_KEY`)
-- `synthetic` - DeepSeek V4.1 Flash (currently) via Synthetic floating alias `syn:large:text` / OpenCode
+- `synthetic` - DeepSeek V4.1 Flash 1017 (currently) via Synthetic floating alias `syn:large:text` / OpenCode
 - `syn-flash` - GLM-4.7-Flash (currently) via Synthetic floating alias `syn:small:text` / OpenCode
-- `syn-kimi` - Kimi-K3 (currently) via Synthetic floating alias `syn:large:vision` / OpenCode — prefer `syn-kimi3` (hf: pin)
-- `syn-kimi3` - Kimi-K3 via Synthetic / OpenCode (vision, 512k context)
-- `syn-qwen` - Qwen3.8-27B (currently) via Synthetic floating alias `syn:small:vision` / OpenCode
-- `syn-minimax` - MiniMax-M3 via Synthetic / OpenCode (vision, 256k context)
-- `syn-nemotron` - Nemotron-3-Super-120B via Synthetic / OpenCode (text, 256k context)
+- `syn-kimi` - Kimi-K3.1-Pro (currently) via Synthetic floating alias `syn:large:vision` / OpenCode — prefer `syn-ergo` (hf: pin)
+- `syn-qwen` - Inkling-2-Mini (currently) via Synthetic floating alias `syn:small:vision` / OpenCode
+- `syn-qwen38` - Qwen3.8-27B via Synthetic / OpenCode (vision, 256k context)
+- `syn-inkling` - Inkling-2-Mini via Synthetic / OpenCode (vision, 1000k context)
+- `syn-ergo` - Amazon Ergo via Synthetic / OpenCode (beta, text-only, 512k context)
 - `syn-glm53` - GLM-5.3 via Synthetic / OpenCode (beta, text-only, 512k context)
 - `syn-glm53-flash` - GLM-5.3-Flash via Synthetic / OpenCode (beta, vision, low-cost)
-- `syn-ds41-flash` - DeepSeek V4.1 Flash via Synthetic / OpenCode (vision, 512k context, 64k max output)
-- `deepseek` - DeepSeek V4.1 Flash via Synthetic / OpenCode (everyday alias of syn-ds41-flash, vision, 512k context)
+- `syn-ds41-flash` - DeepSeek V4.1 Flash 1017 via Synthetic / OpenCode (vision, 512k context, 64k max output)
+- `deepseek` - DeepSeek V4.1 Flash 1017 via Synthetic / OpenCode (everyday alias of syn-ds41-flash, vision, 512k context)
 
 **Local Models:** (opencode + LMStudio; no hosted quota)
 - `local` - Local qwen3.6-35b-a3b via opencode + LMStudio

@@ -449,12 +449,12 @@ class TestRegistryRouterConsistency:
         ]
 
     def test_syn_ds41_flash_and_deepseek_route_to_synthetic_provider(self):
-        """Both DeepSeek shorthands must route to Synthetic's hf:deepseek-ai/DeepSeek-V4.1-Flash via opencode."""
+        """Both DeepSeek shorthands must route to Synthetic's hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via opencode."""
         reg_by_name = {m["name"]: m for m in _load_registry()}
         for name in ("syn-ds41-flash", "deepseek"):
             assert name in reg_by_name, name
             entry = reg_by_name[name]
-            assert entry["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash", name
+            assert entry["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017", name
             assert entry["default_cli"] == "opencode", name
             assert entry["supports_codex_reasoning"] is False, name
             assert entry["command"] == [
@@ -463,7 +463,7 @@ class TestRegistryRouterConsistency:
                 "--format",
                 "json",
                 "-m",
-                "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+                "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
                 "--pure",
                 "--agent",
                 "build",
@@ -478,7 +478,7 @@ class TestRegistryRouterConsistency:
 
             req = router._SHORTHAND[name]
             assert req.family == "synthetic", name
-            assert req.model_id == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash", name
+            assert req.model_id == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017", name
             assert req.force_cli == "opencode", name
             assert req.strict_cli is True, name
 
@@ -511,7 +511,7 @@ class TestRegistryRouterConsistency:
             "--format",
             "json",
             "-m",
-            "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+            "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
             "--pure",
             "--agent",
             "build",
@@ -519,7 +519,7 @@ class TestRegistryRouterConsistency:
         for shorthand in ("syn-ds41-flash", "deepseek"):
             cli, model_id, cmd = router.resolve_model(shorthand)
             assert cli == "opencode", shorthand
-            assert model_id == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash", shorthand
+            assert model_id == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017", shorthand
             assert cmd == expected_cmd, shorthand
 
             # An explicit Codex preference must not override strict routing.

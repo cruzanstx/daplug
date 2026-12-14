@@ -2,6 +2,12 @@
 
 All notable changes to daplug are documented here.
 
+## [0.40.24] - 2026-12-14
+
+- Add Synthetic pins `syn-ergo`, `syn-qwen38` and `syn-inkling`. Omit `--variant` for these models.
+- Pin `deepseek` and `syn-ds41-flash` to DeepSeek-V4.1-Flash-1017. Refresh floating labels; `syn-qwen` tracks Inkling, not Qwen.
+- Retire unlisted pins `syn-kimi3`, `syn-minimax` and `syn-nemotron` without redirecting requests. `syn-kimi` remains a premium floating alias.
+
 ## [0.40.22] - 2026-12-10
 
 ### Fixed

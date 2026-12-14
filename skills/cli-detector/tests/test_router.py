@@ -30,6 +30,18 @@ SYNTHETIC_ROUTER_MODELS = {
     "syn-flash": ("synthetic:syn:small:text", "synthetic/syn:small:text"),
     "syn-kimi": ("synthetic:syn:large:vision", "synthetic/syn:large:vision"),
     "syn-qwen": ("synthetic:syn:small:vision", "synthetic/syn:small:vision"),
+    "syn-qwen38": (
+        "synthetic:hf:Qwen/Qwen3.8-27B",
+        "synthetic/hf:Qwen/Qwen3.8-27B",
+    ),
+    "syn-inkling": (
+        "synthetic:hf:thinkingmachines/Inkling-2-Mini",
+        "synthetic/hf:thinkingmachines/Inkling-2-Mini",
+    ),
+    "syn-ergo": (
+        "synthetic:hf:Amazon-FMR/Ergo",
+        "synthetic/hf:Amazon-FMR/Ergo",
+    ),
     "syn-glm53": (
         "synthetic:hf:zai-org/GLM-5.3",
         "synthetic/hf:zai-org/GLM-5.3",
@@ -39,12 +51,12 @@ SYNTHETIC_ROUTER_MODELS = {
         "synthetic/hf:zai-org/GLM-5.3-Flash",
     ),
     "syn-ds41-flash": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
     ),
     "deepseek": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
     ),
 }
 

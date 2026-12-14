@@ -757,17 +757,17 @@ Synthetic shorthands route through OpenCode's `synthetic` provider and require `
 
 | Shorthand | Model | Best For |
 |-----------|-------|----------|
-| `synthetic` | `syn:large:text` | Synthetic floating alias — currently DeepSeek V4.1 Flash |
+| `synthetic` | `syn:large:text` | Synthetic floating alias — currently DeepSeek V4.1 Flash 1017 |
 | `syn-flash` | `syn:small:text` | Synthetic floating alias — currently GLM-4.7-Flash |
-| `syn-kimi` | `syn:large:vision` | Synthetic floating alias — currently Kimi-K3 (prefer syn-kimi3) |
-| `syn-kimi3` | `hf:moonshotai/Kimi-K3` | Kimi-K3 flagship, vision, 512k context |
-| `syn-qwen` | `syn:small:vision` | Synthetic floating alias — currently Qwen3.8-27B |
-| `syn-minimax` | `hf:MiniMaxAI/MiniMax-M3` | MiniMax-M3 vision, cheap all-rounder |
-| `syn-nemotron` | `hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4` | Nemotron-3-Super-120B, cheapest large text |
+| `syn-kimi` | `syn:large:vision` | Synthetic floating alias — currently Kimi-K3.1-Pro (premium) |
+| `syn-qwen` | `syn:small:vision` | Synthetic floating alias — currently Inkling-2-Mini |
+| `syn-qwen38` | `hf:Qwen/Qwen3.8-27B` | Vision Qwen3.8-27B, 256k context, 64k max output |
+| `syn-inkling` | `hf:thinkingmachines/Inkling-2-Mini` | Vision Inkling-2-Mini, 1000k context, 64k max output |
+| `syn-ergo` | `hf:Amazon-FMR/Ergo` | Beta text-only Amazon Ergo, 512k context, 64k max output ($1.00/MTok in, $0.03/MTok cached, $3.00/MTok out) |
 | `syn-glm53` | `hf:zai-org/GLM-5.3` | Beta text-only GLM-5.3, 512k context, 64k max output ($1.40/MTok in, $0.26/MTok cached, $4.40/MTok out) |
 | `syn-glm53-flash` | `hf:zai-org/GLM-5.3-Flash` | Beta vision GLM-5.3-Flash, low-cost ($0.15/MTok in, $0.04/MTok cached, $0.50/MTok out) |
-| `syn-ds41-flash` | `hf:deepseek-ai/DeepSeek-V4.1-Flash` | DeepSeek V4.1 Flash, vision, 512k context, tools/structured outputs, reasoning efforts none/low/high/xhigh/max |
-| `deepseek` | `hf:deepseek-ai/DeepSeek-V4.1-Flash` | Everyday DeepSeek V4.1 Flash alias (vision, 512k context, identical route to syn-ds41-flash) |
+| `syn-ds41-flash` | `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` | DeepSeek V4.1 Flash 1017, vision, 512k context, tools/structured outputs, reasoning efforts none/low/high/xhigh/max |
+| `deepseek` | `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` | Everyday DeepSeek V4.1 Flash 1017 alias (vision, 512k context, identical route to syn-ds41-flash) |
 
 #### Local
 

@@ -192,13 +192,6 @@ _SHORTHAND: dict[str, _ModelRequest] = {
         force_cli="opencode",
         strict_cli=True,
     ),
-    "syn-kimi3": _ModelRequest(
-        "syn-kimi3",
-        family="synthetic",
-        model_id="synthetic:hf:moonshotai/Kimi-K3",
-        force_cli="opencode",
-        strict_cli=True,
-    ),
     "syn-qwen": _ModelRequest(
         "syn-qwen",
         family="synthetic",
@@ -206,17 +199,24 @@ _SHORTHAND: dict[str, _ModelRequest] = {
         force_cli="opencode",
         strict_cli=True,
     ),
-    "syn-minimax": _ModelRequest(
-        "syn-minimax",
+    "syn-qwen38": _ModelRequest(
+        "syn-qwen38",
         family="synthetic",
-        model_id="synthetic:hf:MiniMaxAI/MiniMax-M3",
+        model_id="synthetic:hf:Qwen/Qwen3.8-27B",
         force_cli="opencode",
         strict_cli=True,
     ),
-    "syn-nemotron": _ModelRequest(
-        "syn-nemotron",
+    "syn-inkling": _ModelRequest(
+        "syn-inkling",
         family="synthetic",
-        model_id="synthetic:hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+        model_id="synthetic:hf:thinkingmachines/Inkling-2-Mini",
+        force_cli="opencode",
+        strict_cli=True,
+    ),
+    "syn-ergo": _ModelRequest(
+        "syn-ergo",
+        family="synthetic",
+        model_id="synthetic:hf:Amazon-FMR/Ergo",
         force_cli="opencode",
         strict_cli=True,
     ),
@@ -243,14 +243,14 @@ _SHORTHAND: dict[str, _ModelRequest] = {
     "syn-ds41-flash": _ModelRequest(
         "syn-ds41-flash",
         family="synthetic",
-        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
         force_cli="opencode",
         strict_cli=True,
     ),
     "deepseek": _ModelRequest(
         "deepseek",
         family="synthetic",
-        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
         force_cli="opencode",
         strict_cli=True,
     ),

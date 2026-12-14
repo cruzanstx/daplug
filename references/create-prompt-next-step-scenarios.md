@@ -108,15 +108,15 @@ If user chooses "Run prompt now", run `npx cclimits --json 2>/dev/null`, summari
   **Synthetic:** {usage status}
   64. synthetic - {requests}/{limit} requests - Synthetic floating (currently DS V4.1 Flash)
   65. syn-flash - {requests}/{limit} requests - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3) vision
-  67. syn-kimi3 - {requests}/{limit} requests - Synthetic Kimi-K3 vision
-  68. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Qwen3.8-27B) vision
-  69. syn-minimax - {requests}/{limit} requests - Synthetic MiniMax-M3 vision
-  70. syn-nemotron - {requests}/{limit} requests - Synthetic Nemotron-3-Super
+  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  67. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Inkling-2-Mini) vision
+  68. syn-qwen38 - {requests}/{limit} requests - Synthetic Qwen3.8-27B vision
+  69. syn-inkling - {requests}/{limit} requests - Synthetic Inkling-2-Mini vision
+  70. syn-ergo - {requests}/{limit} requests - Synthetic Amazon Ergo beta text-only
   71. syn-glm53 - {requests}/{limit} requests - Synthetic GLM-5.3 beta text-only
   72. syn-glm53-flash - {requests}/{limit} requests - Synthetic GLM-5.3-Flash beta vision
-  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash vision
-  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash (alias of syn-ds41-flash)
+  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 vision
+  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
   75. local - local qwen3.6-35b-a3b, no quota
@@ -246,15 +246,15 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   **Synthetic:** {usage status}
   64. synthetic - {requests}/{limit} requests - Synthetic floating (currently DS V4.1 Flash)
   65. syn-flash - {requests}/{limit} requests - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3) vision
-  67. syn-kimi3 - {requests}/{limit} requests - Synthetic Kimi-K3 vision
-  68. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Qwen3.8-27B) vision
-  69. syn-minimax - {requests}/{limit} requests - Synthetic MiniMax-M3 vision
-  70. syn-nemotron - {requests}/{limit} requests - Synthetic Nemotron-3-Super
+  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  67. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Inkling-2-Mini) vision
+  68. syn-qwen38 - {requests}/{limit} requests - Synthetic Qwen3.8-27B vision
+  69. syn-inkling - {requests}/{limit} requests - Synthetic Inkling-2-Mini vision
+  70. syn-ergo - {requests}/{limit} requests - Synthetic Amazon Ergo beta text-only
   71. syn-glm53 - {requests}/{limit} requests - Synthetic GLM-5.3 beta text-only
   72. syn-glm53-flash - {requests}/{limit} requests - Synthetic GLM-5.3-Flash beta vision
-  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash vision
-  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash (alias of syn-ds41-flash)
+  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 vision
+  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
   75. local - local qwen3.6-35b-a3b, no quota
@@ -385,15 +385,15 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   **Synthetic:** {usage status}
   64. synthetic - {requests}/{limit} requests - Synthetic floating (currently DS V4.1 Flash)
   65. syn-flash - {requests}/{limit} requests - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3) vision
-  67. syn-kimi3 - {requests}/{limit} requests - Synthetic Kimi-K3 vision
-  68. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Qwen3.8-27B) vision
-  69. syn-minimax - {requests}/{limit} requests - Synthetic MiniMax-M3 vision
-  70. syn-nemotron - {requests}/{limit} requests - Synthetic Nemotron-3-Super
+  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  67. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Inkling-2-Mini) vision
+  68. syn-qwen38 - {requests}/{limit} requests - Synthetic Qwen3.8-27B vision
+  69. syn-inkling - {requests}/{limit} requests - Synthetic Inkling-2-Mini vision
+  70. syn-ergo - {requests}/{limit} requests - Synthetic Amazon Ergo beta text-only
   71. syn-glm53 - {requests}/{limit} requests - Synthetic GLM-5.3 beta text-only
   72. syn-glm53-flash - {requests}/{limit} requests - Synthetic GLM-5.3-Flash beta vision
-  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash vision
-  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash (alias of syn-ds41-flash)
+  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 vision
+  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
   75. local - local qwen3.6-35b-a3b, no quota

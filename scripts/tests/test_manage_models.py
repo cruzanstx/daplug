@@ -205,7 +205,7 @@ def test_syn_ds41_flash_and_deepseek_registry_entries(tmp_path: Path):
         "--format",
         "json",
         "-m",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "--pure",
         "--agent",
         "build",
@@ -220,7 +220,7 @@ def test_syn_ds41_flash_and_deepseek_registry_entries(tmp_path: Path):
     for name in ("syn-ds41-flash", "deepseek"):
         assert name in by_name, name
         entry = by_name[name]
-        assert entry["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash", name
+        assert entry["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017", name
         assert entry["default_cli"] == "opencode", name
         assert entry["supports_codex_reasoning"] is False, name
         assert entry["command"] == expected_command, name
