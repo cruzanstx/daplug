@@ -105,29 +105,47 @@ If user chooses "Run prompt now", run `npx cclimits --json 2>/dev/null`, summari
   62. kimi - {X}% used - Kimi K2.5 via OpenCode
   63. opencode - {X}% used - OpenCode GLM-4.7
 
-  **Synthetic:** {usage status}
-  64. synthetic - {requests}/{limit} requests - Synthetic floating (currently DS V4.1 Flash)
-  65. syn-flash - {requests}/{limit} requests - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3.1-Pro) vision
-  67. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Inkling-2-Mini) vision
-  68. syn-qwen38 - {requests}/{limit} requests - Synthetic Qwen3.8-27B vision
-  69. syn-inkling - {requests}/{limit} requests - Synthetic Inkling-2-Mini vision
-  70. syn-ergo - {requests}/{limit} requests - Synthetic Amazon Ergo beta text-only
-  71. syn-glm53 - {requests}/{limit} requests - Synthetic GLM-5.3 beta text-only
-  72. syn-glm53-flash - {requests}/{limit} requests - Synthetic GLM-5.3-Flash beta vision
-  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 vision
-  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
+  **Synthetic:** {requests}/{limit} requests
+  64. synthetic - Synthetic floating (currently DS V4.1 Flash)
+  65. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
+  66. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  67. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
+  68. syn-qwen38 - Synthetic Qwen3.8-27B vision
+  69. syn-inkling - Synthetic Inkling-2-Mini vision
+  70. synthetic-fast - Fast (2× quota)
+  71. syn-flash-fast - Fast (2× quota)
+  72. syn-kimi-fast - Fast (2× quota)
+  73. syn-qwen-fast - Fast (2× quota)
+  74. syn-qwen38-fast - Fast (2× quota)
+  75. syn-inkling-fast - Fast (2× quota)
+  76. syn-large-text - Floating
+  77. syn-small-text - Floating
+  78. syn-large-vision - Floating
+  79. syn-small-vision - Floating
+  80. syn-large-text-fast - Floating, 2× quota
+  81. syn-small-text-fast - Floating, 2× quota
+  82. syn-large-vision-fast - Floating, 2× quota
+  83. syn-small-vision-fast - Floating, 2× quota
+  84. syn-ergo-fast - Fast (2× quota)
+  85. syn-glm53-fast - Fast (2× quota)
+  86. syn-glm53-flash-fast - Fast (2× quota)
+  87. syn-ds41-flash-fast - Fast (2× quota)
+  88. syn-ergo - Synthetic Amazon Ergo beta text-only
+  89. syn-glm53 - Synthetic GLM-5.3 beta text-only
+  90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
+  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1017 vision
+  92. deepseek - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
-  75. local - local qwen3.6-35b-a3b, no quota
-  76. qwen - local qwen3.6-35b-a3b, no quota
-  77. devstral - local Devstral, no quota
-  78. glm-local - local GLM-4.7 Flash, no quota
-  79. qwen-small - local qwen3-4b, no quota
-  80. qwen36 - local qwen3.6-35b-a3b, no quota
-  81. qwen36-27b - local qwen3.6-27b, no quota
+  93. local - local qwen3.6-35b-a3b, no quota
+  94. qwen - local qwen3.6-35b-a3b, no quota
+  95. devstral - local Devstral, no quota
+  96. glm-local - local GLM-4.7 Flash, no quota
+  97. qwen-small - local qwen3-4b, no quota
+  98. qwen36 - local qwen3.6-35b-a3b, no quota
+  99. qwen36-27b - local qwen3.6-27b, no quota
 
-  Choose (1-81), or type model with flags (e.g., 'codex --worktree --loop'): _
+  Choose (1-99), or type model with flags (e.g., 'codex --worktree --loop'): _
 <!-- END GENERATED: create-prompt-selection-menu -->
 
 After selection:
@@ -243,29 +261,47 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   62. kimi - {X}% used - Kimi K2.5 via OpenCode
   63. opencode - {X}% used - OpenCode GLM-4.7
 
-  **Synthetic:** {usage status}
-  64. synthetic - {requests}/{limit} requests - Synthetic floating (currently DS V4.1 Flash)
-  65. syn-flash - {requests}/{limit} requests - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3.1-Pro) vision
-  67. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Inkling-2-Mini) vision
-  68. syn-qwen38 - {requests}/{limit} requests - Synthetic Qwen3.8-27B vision
-  69. syn-inkling - {requests}/{limit} requests - Synthetic Inkling-2-Mini vision
-  70. syn-ergo - {requests}/{limit} requests - Synthetic Amazon Ergo beta text-only
-  71. syn-glm53 - {requests}/{limit} requests - Synthetic GLM-5.3 beta text-only
-  72. syn-glm53-flash - {requests}/{limit} requests - Synthetic GLM-5.3-Flash beta vision
-  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 vision
-  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
+  **Synthetic:** {requests}/{limit} requests
+  64. synthetic - Synthetic floating (currently DS V4.1 Flash)
+  65. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
+  66. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  67. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
+  68. syn-qwen38 - Synthetic Qwen3.8-27B vision
+  69. syn-inkling - Synthetic Inkling-2-Mini vision
+  70. synthetic-fast - Fast (2× quota)
+  71. syn-flash-fast - Fast (2× quota)
+  72. syn-kimi-fast - Fast (2× quota)
+  73. syn-qwen-fast - Fast (2× quota)
+  74. syn-qwen38-fast - Fast (2× quota)
+  75. syn-inkling-fast - Fast (2× quota)
+  76. syn-large-text - Floating
+  77. syn-small-text - Floating
+  78. syn-large-vision - Floating
+  79. syn-small-vision - Floating
+  80. syn-large-text-fast - Floating, 2× quota
+  81. syn-small-text-fast - Floating, 2× quota
+  82. syn-large-vision-fast - Floating, 2× quota
+  83. syn-small-vision-fast - Floating, 2× quota
+  84. syn-ergo-fast - Fast (2× quota)
+  85. syn-glm53-fast - Fast (2× quota)
+  86. syn-glm53-flash-fast - Fast (2× quota)
+  87. syn-ds41-flash-fast - Fast (2× quota)
+  88. syn-ergo - Synthetic Amazon Ergo beta text-only
+  89. syn-glm53 - Synthetic GLM-5.3 beta text-only
+  90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
+  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1017 vision
+  92. deepseek - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
-  75. local - local qwen3.6-35b-a3b, no quota
-  76. qwen - local qwen3.6-35b-a3b, no quota
-  77. devstral - local Devstral, no quota
-  78. glm-local - local GLM-4.7 Flash, no quota
-  79. qwen-small - local qwen3-4b, no quota
-  80. qwen36 - local qwen3.6-35b-a3b, no quota
-  81. qwen36-27b - local qwen3.6-27b, no quota
+  93. local - local qwen3.6-35b-a3b, no quota
+  94. qwen - local qwen3.6-35b-a3b, no quota
+  95. devstral - local Devstral, no quota
+  96. glm-local - local GLM-4.7 Flash, no quota
+  97. qwen-small - local qwen3-4b, no quota
+  98. qwen36 - local qwen3.6-35b-a3b, no quota
+  99. qwen36-27b - local qwen3.6-27b, no quota
 
-  Choose (1-81), or type model with flags (e.g., 'codex --worktree --loop'): _
+  Choose (1-99), or type model with flags (e.g., 'codex --worktree --loop'): _
 <!-- END GENERATED: create-prompt-parallel-selection-menu -->
 
 After selection:
@@ -382,29 +418,47 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   62. kimi - {X}% used - Kimi K2.5 via OpenCode
   63. opencode - {X}% used - OpenCode GLM-4.7
 
-  **Synthetic:** {usage status}
-  64. synthetic - {requests}/{limit} requests - Synthetic floating (currently DS V4.1 Flash)
-  65. syn-flash - {requests}/{limit} requests - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - {requests}/{limit} requests - Synthetic floating (currently Kimi-K3.1-Pro) vision
-  67. syn-qwen - {requests}/{limit} requests - Synthetic floating (currently Inkling-2-Mini) vision
-  68. syn-qwen38 - {requests}/{limit} requests - Synthetic Qwen3.8-27B vision
-  69. syn-inkling - {requests}/{limit} requests - Synthetic Inkling-2-Mini vision
-  70. syn-ergo - {requests}/{limit} requests - Synthetic Amazon Ergo beta text-only
-  71. syn-glm53 - {requests}/{limit} requests - Synthetic GLM-5.3 beta text-only
-  72. syn-glm53-flash - {requests}/{limit} requests - Synthetic GLM-5.3-Flash beta vision
-  73. syn-ds41-flash - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 vision
-  74. deepseek - {requests}/{limit} requests - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
+  **Synthetic:** {requests}/{limit} requests
+  64. synthetic - Synthetic floating (currently DS V4.1 Flash)
+  65. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
+  66. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  67. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
+  68. syn-qwen38 - Synthetic Qwen3.8-27B vision
+  69. syn-inkling - Synthetic Inkling-2-Mini vision
+  70. synthetic-fast - Fast (2× quota)
+  71. syn-flash-fast - Fast (2× quota)
+  72. syn-kimi-fast - Fast (2× quota)
+  73. syn-qwen-fast - Fast (2× quota)
+  74. syn-qwen38-fast - Fast (2× quota)
+  75. syn-inkling-fast - Fast (2× quota)
+  76. syn-large-text - Floating
+  77. syn-small-text - Floating
+  78. syn-large-vision - Floating
+  79. syn-small-vision - Floating
+  80. syn-large-text-fast - Floating, 2× quota
+  81. syn-small-text-fast - Floating, 2× quota
+  82. syn-large-vision-fast - Floating, 2× quota
+  83. syn-small-vision-fast - Floating, 2× quota
+  84. syn-ergo-fast - Fast (2× quota)
+  85. syn-glm53-fast - Fast (2× quota)
+  86. syn-glm53-flash-fast - Fast (2× quota)
+  87. syn-ds41-flash-fast - Fast (2× quota)
+  88. syn-ergo - Synthetic Amazon Ergo beta text-only
+  89. syn-glm53 - Synthetic GLM-5.3 beta text-only
+  90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
+  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1017 vision
+  92. deepseek - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
-  75. local - local qwen3.6-35b-a3b, no quota
-  76. qwen - local qwen3.6-35b-a3b, no quota
-  77. devstral - local Devstral, no quota
-  78. glm-local - local GLM-4.7 Flash, no quota
-  79. qwen-small - local qwen3-4b, no quota
-  80. qwen36 - local qwen3.6-35b-a3b, no quota
-  81. qwen36-27b - local qwen3.6-27b, no quota
+  93. local - local qwen3.6-35b-a3b, no quota
+  94. qwen - local qwen3.6-35b-a3b, no quota
+  95. devstral - local Devstral, no quota
+  96. glm-local - local GLM-4.7 Flash, no quota
+  97. qwen-small - local qwen3-4b, no quota
+  98. qwen36 - local qwen3.6-35b-a3b, no quota
+  99. qwen36-27b - local qwen3.6-27b, no quota
 
-  Choose (1-81), or type model with flags (e.g., 'codex --worktree --loop'): _
+  Choose (1-99), or type model with flags (e.g., 'codex --worktree --loop'): _
 <!-- END GENERATED: create-prompt-sequential-selection-menu -->
 
 After selection:

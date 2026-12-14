@@ -431,14 +431,12 @@ def render_model_selection_menu(registry: dict, choose_label: str) -> str:
         if not family_models:
             continue
         status = "{show each model's usage}" if family == "Google Gemini" else "{usage status}"
+        if family == "Synthetic":
+            status = "{requests}/{limit} requests"
         lines.append(f"  **{title}:** {status}")
         for model in family_models:
             usage = "{X}% used - "
-            if family in {"Synthetic"}:
-                usage = "{requests}/{limit} requests - "
-            elif family == "Local":
-                usage = ""
-            elif family == "Claude":
+            if family in {"Synthetic", "Local", "Claude"}:
                 usage = ""
             lines.append(f"  {option}. {model['name']} - {usage}{docs(model, 'menu_note')}")
             option += 1

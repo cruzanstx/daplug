@@ -226,6 +226,24 @@ Location: `{git_root}/prompts/` (active) and `{git_root}/prompts/completed/` (ar
 | `syn-qwen` | opencode | Synthetic floating alias `syn:small:vision` — currently Inkling-2-Mini (legacy name; use `syn-qwen38` for Qwen). Synthetic floating alias — binding is server-side and can change without a daplug release. Re-verify with the probe in scripts/models.json docs (chat-completion response `model` field).  |
 | `syn-qwen38` | opencode | Qwen3.8-27B via Synthetic (`hf:Qwen/Qwen3.8-27B`, vision, 256k context, 64k max output) |
 | `syn-inkling` | opencode | Inkling-2-Mini via Synthetic (`hf:thinkingmachines/Inkling-2-Mini`, vision, 1000k context, 64k max output) |
+| `synthetic-fast` | opencode | syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-flash-fast` | opencode | syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-kimi-fast` | opencode | syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-qwen-fast` | opencode | syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-qwen38-fast` | opencode | hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-inkling-fast` | opencode | hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-large-text` | opencode | Synthetic floating `syn:large:text` |
+| `syn-small-text` | opencode | Synthetic floating `syn:small:text` |
+| `syn-large-vision` | opencode | Synthetic floating `syn:large:vision` |
+| `syn-small-vision` | opencode | Synthetic floating `syn:small:vision` |
+| `syn-large-text-fast` | opencode | Synthetic floating `fast:syn:large:text` (2× quota) |
+| `syn-small-text-fast` | opencode | Synthetic floating `fast:syn:small:text` (2× quota) |
+| `syn-large-vision-fast` | opencode | Synthetic floating `fast:syn:large:vision` (2× quota) |
+| `syn-small-vision-fast` | opencode | Synthetic floating `fast:syn:small:vision` (2× quota) |
+| `syn-ergo-fast` | opencode | hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-glm53-fast` | opencode | hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-glm53-flash-fast` | opencode | hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-ds41-flash-fast` | opencode | hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-ergo` | opencode | Amazon Ergo via Synthetic (`hf:Amazon-FMR/Ergo`, beta, text-only, 512k context, 64k max output) |
 | `syn-glm53` | opencode | GLM-5.3 via Synthetic (`hf:zai-org/GLM-5.3`, beta, text-only, 512k context, 64k max output) |
 | `syn-glm53-flash` | opencode | GLM-5.3-Flash via Synthetic (`hf:zai-org/GLM-5.3-Flash`, beta, vision, low-cost) |

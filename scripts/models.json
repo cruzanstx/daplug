@@ -2755,6 +2755,834 @@
       }
     },
     {
+      "name": "synthetic-fast",
+      "display": "synthetic-fast — syn:large:text via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:syn:large:text",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:large:text",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:large:text --pure --agent build",
+        "reference_description": "syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:large:text`",
+        "best_for": "syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-flash-fast",
+      "display": "syn-flash-fast — syn:small:text via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:syn:small:text",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:small:text",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:small:text --pure --agent build",
+        "reference_description": "syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:small:text`",
+        "best_for": "syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-kimi-fast",
+      "display": "syn-kimi-fast — syn:large:vision via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:syn:large:vision",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:large:vision",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:large:vision --pure --agent build",
+        "reference_description": "syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:large:vision`",
+        "best_for": "syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-qwen-fast",
+      "display": "syn-qwen-fast — syn:small:vision via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:syn:small:vision",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:small:vision",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:small:vision --pure --agent build",
+        "reference_description": "syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:small:vision`",
+        "best_for": "syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-qwen38-fast",
+      "display": "syn-qwen38-fast — hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:hf:Qwen/Qwen3.8-27B",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:hf:Qwen/Qwen3.8-27B",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:hf:Qwen/Qwen3.8-27B --pure --agent build",
+        "reference_description": "hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:hf:Qwen/Qwen3.8-27B`",
+        "best_for": "hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-inkling-fast",
+      "display": "syn-inkling-fast — hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:hf:thinkingmachines/Inkling-2-Mini",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:hf:thinkingmachines/Inkling-2-Mini",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:hf:thinkingmachines/Inkling-2-Mini --pure --agent build",
+        "reference_description": "hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:hf:thinkingmachines/Inkling-2-Mini`",
+        "best_for": "hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-large-text",
+      "display": "syn-large-text — Synthetic floating `syn:large:text`",
+      "model_id": "synthetic:syn:large:text",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "synthetic",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/syn:large:text",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `syn:large:text`",
+        "option_description": "Synthetic floating `syn:large:text`",
+        "reference_cli": "opencode run --format json -m synthetic/syn:large:text --pure --agent build",
+        "reference_description": "Synthetic floating `syn:large:text`",
+        "readme_section": "Synthetic",
+        "readme_model": "`syn:large:text`",
+        "best_for": "Synthetic floating `syn:large:text`",
+        "prompt_description": "Synthetic floating `syn:large:text`",
+        "menu_note": "Floating",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-small-text",
+      "display": "syn-small-text — Synthetic floating `syn:small:text`",
+      "model_id": "synthetic:syn:small:text",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "syn-flash",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/syn:small:text",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `syn:small:text`",
+        "option_description": "Synthetic floating `syn:small:text`",
+        "reference_cli": "opencode run --format json -m synthetic/syn:small:text --pure --agent build",
+        "reference_description": "Synthetic floating `syn:small:text`",
+        "readme_section": "Synthetic",
+        "readme_model": "`syn:small:text`",
+        "best_for": "Synthetic floating `syn:small:text`",
+        "prompt_description": "Synthetic floating `syn:small:text`",
+        "menu_note": "Floating",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-large-vision",
+      "display": "syn-large-vision — Synthetic floating `syn:large:vision`",
+      "model_id": "synthetic:syn:large:vision",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "syn-kimi",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/syn:large:vision",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `syn:large:vision`",
+        "option_description": "Synthetic floating `syn:large:vision`",
+        "reference_cli": "opencode run --format json -m synthetic/syn:large:vision --pure --agent build",
+        "reference_description": "Synthetic floating `syn:large:vision`",
+        "readme_section": "Synthetic",
+        "readme_model": "`syn:large:vision`",
+        "best_for": "Synthetic floating `syn:large:vision`",
+        "prompt_description": "Synthetic floating `syn:large:vision`",
+        "menu_note": "Floating",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-small-vision",
+      "display": "syn-small-vision — Synthetic floating `syn:small:vision`",
+      "model_id": "synthetic:syn:small:vision",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "syn-qwen",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/syn:small:vision",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `syn:small:vision`",
+        "option_description": "Synthetic floating `syn:small:vision`",
+        "reference_cli": "opencode run --format json -m synthetic/syn:small:vision --pure --agent build",
+        "reference_description": "Synthetic floating `syn:small:vision`",
+        "readme_section": "Synthetic",
+        "readme_model": "`syn:small:vision`",
+        "best_for": "Synthetic floating `syn:small:vision`",
+        "prompt_description": "Synthetic floating `syn:small:vision`",
+        "menu_note": "Floating",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-large-text-fast",
+      "display": "syn-large-text-fast — Synthetic floating `fast:syn:large:text` (2× quota)",
+      "model_id": "synthetic:fast:syn:large:text",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "synthetic-fast",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:large:text",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `fast:syn:large:text` (2× quota)",
+        "option_description": "Synthetic floating `fast:syn:large:text` (2× quota)",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:large:text --pure --agent build",
+        "reference_description": "Synthetic floating `fast:syn:large:text` (2× quota)",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:large:text`",
+        "best_for": "Synthetic floating `fast:syn:large:text` (2× quota)",
+        "prompt_description": "Synthetic floating `fast:syn:large:text` (2× quota)",
+        "menu_note": "Floating, 2× quota",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-small-text-fast",
+      "display": "syn-small-text-fast — Synthetic floating `fast:syn:small:text` (2× quota)",
+      "model_id": "synthetic:fast:syn:small:text",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "syn-flash-fast",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:small:text",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `fast:syn:small:text` (2× quota)",
+        "option_description": "Synthetic floating `fast:syn:small:text` (2× quota)",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:small:text --pure --agent build",
+        "reference_description": "Synthetic floating `fast:syn:small:text` (2× quota)",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:small:text`",
+        "best_for": "Synthetic floating `fast:syn:small:text` (2× quota)",
+        "prompt_description": "Synthetic floating `fast:syn:small:text` (2× quota)",
+        "menu_note": "Floating, 2× quota",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-large-vision-fast",
+      "display": "syn-large-vision-fast — Synthetic floating `fast:syn:large:vision` (2× quota)",
+      "model_id": "synthetic:fast:syn:large:vision",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "syn-kimi-fast",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:large:vision",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `fast:syn:large:vision` (2× quota)",
+        "option_description": "Synthetic floating `fast:syn:large:vision` (2× quota)",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:large:vision --pure --agent build",
+        "reference_description": "Synthetic floating `fast:syn:large:vision` (2× quota)",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:large:vision`",
+        "best_for": "Synthetic floating `fast:syn:large:vision` (2× quota)",
+        "prompt_description": "Synthetic floating `fast:syn:large:vision` (2× quota)",
+        "menu_note": "Floating, 2× quota",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-small-vision-fast",
+      "display": "syn-small-vision-fast — Synthetic floating `fast:syn:small:vision` (2× quota)",
+      "model_id": "synthetic:fast:syn:small:vision",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": "syn-qwen-fast",
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:syn:small:vision",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "Synthetic floating `fast:syn:small:vision` (2× quota)",
+        "option_description": "Synthetic floating `fast:syn:small:vision` (2× quota)",
+        "reference_cli": "opencode run --format json -m synthetic/fast:syn:small:vision --pure --agent build",
+        "reference_description": "Synthetic floating `fast:syn:small:vision` (2× quota)",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:syn:small:vision`",
+        "best_for": "Synthetic floating `fast:syn:small:vision` (2× quota)",
+        "prompt_description": "Synthetic floating `fast:syn:small:vision` (2× quota)",
+        "menu_note": "Floating, 2× quota",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-ergo-fast",
+      "display": "syn-ergo-fast — hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:hf:Amazon-FMR/Ergo",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:hf:Amazon-FMR/Ergo",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:hf:Amazon-FMR/Ergo --pure --agent build",
+        "reference_description": "hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:hf:Amazon-FMR/Ergo`",
+        "best_for": "hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-glm53-fast",
+      "display": "syn-glm53-fast — hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:hf:zai-org/GLM-5.3",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:hf:zai-org/GLM-5.3",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:hf:zai-org/GLM-5.3 --pure --agent build",
+        "reference_description": "hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:hf:zai-org/GLM-5.3`",
+        "best_for": "hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-glm53-flash-fast",
+      "display": "syn-glm53-flash-fast — hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:hf:zai-org/GLM-5.3-Flash",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:hf:zai-org/GLM-5.3-Flash",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:hf:zai-org/GLM-5.3-Flash --pure --agent build",
+        "reference_description": "hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:hf:zai-org/GLM-5.3-Flash`",
+        "best_for": "hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "syn-ds41-flash-fast",
+      "display": "syn-ds41-flash-fast — hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only)",
+      "model_id": "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "default_cli": "opencode",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": null,
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "arg",
+      "command": [
+        "opencode",
+        "run",
+        "--format",
+        "json",
+        "-m",
+        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "--pure",
+        "--agent",
+        "build"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "opencode"
+        ],
+        "force_direct_opencode": true,
+        "google": false,
+        "synthetic": true
+      },
+      "docs": {
+        "family": "Synthetic",
+        "cli_label": "opencode",
+        "actual_model": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "option_description": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "reference_cli": "opencode run --format json -m synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 --pure --agent build",
+        "reference_description": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "readme_section": "Synthetic",
+        "readme_model": "`fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017`",
+        "best_for": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "prompt_description": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning",
+        "menu_note": "Fast (2× quota)",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
       "name": "syn-ergo",
       "display": "syn-ergo (Amazon Ergo via Synthetic — beta, text-only, 512k context)",
       "model_id": "synthetic:hf:Amazon-FMR/Ergo",

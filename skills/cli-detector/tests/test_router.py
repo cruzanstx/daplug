@@ -38,6 +38,78 @@ SYNTHETIC_ROUTER_MODELS = {
         "synthetic:hf:thinkingmachines/Inkling-2-Mini",
         "synthetic/hf:thinkingmachines/Inkling-2-Mini",
     ),
+    "synthetic-fast": (
+        "synthetic:fast:syn:large:text",
+        "synthetic/fast:syn:large:text",
+    ),
+    "syn-flash-fast": (
+        "synthetic:fast:syn:small:text",
+        "synthetic/fast:syn:small:text",
+    ),
+    "syn-kimi-fast": (
+        "synthetic:fast:syn:large:vision",
+        "synthetic/fast:syn:large:vision",
+    ),
+    "syn-qwen-fast": (
+        "synthetic:fast:syn:small:vision",
+        "synthetic/fast:syn:small:vision",
+    ),
+    "syn-qwen38-fast": (
+        "synthetic:fast:hf:Qwen/Qwen3.8-27B",
+        "synthetic/fast:hf:Qwen/Qwen3.8-27B",
+    ),
+    "syn-inkling-fast": (
+        "synthetic:fast:hf:thinkingmachines/Inkling-2-Mini",
+        "synthetic/fast:hf:thinkingmachines/Inkling-2-Mini",
+    ),
+    "syn-large-text": (
+        "synthetic:syn:large:text",
+        "synthetic/syn:large:text",
+    ),
+    "syn-small-text": (
+        "synthetic:syn:small:text",
+        "synthetic/syn:small:text",
+    ),
+    "syn-large-vision": (
+        "synthetic:syn:large:vision",
+        "synthetic/syn:large:vision",
+    ),
+    "syn-small-vision": (
+        "synthetic:syn:small:vision",
+        "synthetic/syn:small:vision",
+    ),
+    "syn-large-text-fast": (
+        "synthetic:fast:syn:large:text",
+        "synthetic/fast:syn:large:text",
+    ),
+    "syn-small-text-fast": (
+        "synthetic:fast:syn:small:text",
+        "synthetic/fast:syn:small:text",
+    ),
+    "syn-large-vision-fast": (
+        "synthetic:fast:syn:large:vision",
+        "synthetic/fast:syn:large:vision",
+    ),
+    "syn-small-vision-fast": (
+        "synthetic:fast:syn:small:vision",
+        "synthetic/fast:syn:small:vision",
+    ),
+    "syn-ergo-fast": (
+        "synthetic:fast:hf:Amazon-FMR/Ergo",
+        "synthetic/fast:hf:Amazon-FMR/Ergo",
+    ),
+    "syn-glm53-fast": (
+        "synthetic:fast:hf:zai-org/GLM-5.3",
+        "synthetic/fast:hf:zai-org/GLM-5.3",
+    ),
+    "syn-glm53-flash-fast": (
+        "synthetic:fast:hf:zai-org/GLM-5.3-Flash",
+        "synthetic/fast:hf:zai-org/GLM-5.3-Flash",
+    ),
+    "syn-ds41-flash-fast": (
+        "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    ),
     "syn-ergo": (
         "synthetic:hf:Amazon-FMR/Ergo",
         "synthetic/hf:Amazon-FMR/Ergo",

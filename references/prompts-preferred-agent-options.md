@@ -72,6 +72,24 @@
 - `syn-qwen` - Inkling-2-Mini (currently) via Synthetic floating alias `syn:small:vision` / OpenCode
 - `syn-qwen38` - Qwen3.8-27B via Synthetic / OpenCode (vision, 256k context)
 - `syn-inkling` - Inkling-2-Mini via Synthetic / OpenCode (vision, 1000k context)
+- `synthetic-fast` - syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-flash-fast` - syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-kimi-fast` - syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-qwen-fast` - syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-qwen38-fast` - hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-inkling-fast` - hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-large-text` - Synthetic floating `syn:large:text`
+- `syn-small-text` - Synthetic floating `syn:small:text`
+- `syn-large-vision` - Synthetic floating `syn:large:vision`
+- `syn-small-vision` - Synthetic floating `syn:small:vision`
+- `syn-large-text-fast` - Synthetic floating `fast:syn:large:text` (2× quota)
+- `syn-small-text-fast` - Synthetic floating `fast:syn:small:text` (2× quota)
+- `syn-large-vision-fast` - Synthetic floating `fast:syn:large:vision` (2× quota)
+- `syn-small-vision-fast` - Synthetic floating `fast:syn:small:vision` (2× quota)
+- `syn-ergo-fast` - hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-glm53-fast` - hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-glm53-flash-fast` - hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-ds41-flash-fast` - hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
 - `syn-ergo` - Amazon Ergo via Synthetic / OpenCode (beta, text-only, 512k context)
 - `syn-glm53` - GLM-5.3 via Synthetic / OpenCode (beta, text-only, 512k context)
 - `syn-glm53-flash` - GLM-5.3-Flash via Synthetic / OpenCode (beta, vision, low-cost)

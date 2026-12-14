@@ -2,6 +2,11 @@
 
 All notable changes to daplug are documented here.
 
+## [0.40.25] - 2026-12-14
+
+- Add `syn-large-text`, `syn-small-text`, `syn-large-vision` and `syn-small-vision`, each with a `-fast` counterpart. Existing shorthands and defaults are unchanged.
+- Add opt-in Synthetic Fast Mode for pinned models and floating routes, including `syn-ergo-fast` and `syn-glm53-fast`. Fast requests use twice the rate-limit quota on eligible plans. Omit `--variant` for Fast routes.
+
 ## [0.40.24] - 2026-12-14
 
 - Add Synthetic pins `syn-ergo`, `syn-qwen38` and `syn-inkling`. Omit `--variant` for these models.

@@ -763,6 +763,24 @@ Synthetic shorthands route through OpenCode's `synthetic` provider and require `
 | `syn-qwen` | `syn:small:vision` | Synthetic floating alias — currently Inkling-2-Mini |
 | `syn-qwen38` | `hf:Qwen/Qwen3.8-27B` | Vision Qwen3.8-27B, 256k context, 64k max output |
 | `syn-inkling` | `hf:thinkingmachines/Inkling-2-Mini` | Vision Inkling-2-Mini, 1000k context, 64k max output |
+| `synthetic-fast` | `fast:syn:large:text` | syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-flash-fast` | `fast:syn:small:text` | syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-kimi-fast` | `fast:syn:large:vision` | syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-qwen-fast` | `fast:syn:small:vision` | syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-qwen38-fast` | `fast:hf:Qwen/Qwen3.8-27B` | hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-inkling-fast` | `fast:hf:thinkingmachines/Inkling-2-Mini` | hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-large-text` | `syn:large:text` | Synthetic floating `syn:large:text` |
+| `syn-small-text` | `syn:small:text` | Synthetic floating `syn:small:text` |
+| `syn-large-vision` | `syn:large:vision` | Synthetic floating `syn:large:vision` |
+| `syn-small-vision` | `syn:small:vision` | Synthetic floating `syn:small:vision` |
+| `syn-large-text-fast` | `fast:syn:large:text` | Synthetic floating `fast:syn:large:text` (2× quota) |
+| `syn-small-text-fast` | `fast:syn:small:text` | Synthetic floating `fast:syn:small:text` (2× quota) |
+| `syn-large-vision-fast` | `fast:syn:large:vision` | Synthetic floating `fast:syn:large:vision` (2× quota) |
+| `syn-small-vision-fast` | `fast:syn:small:vision` | Synthetic floating `fast:syn:small:vision` (2× quota) |
+| `syn-ergo-fast` | `fast:hf:Amazon-FMR/Ergo` | hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-glm53-fast` | `fast:hf:zai-org/GLM-5.3` | hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-glm53-flash-fast` | `fast:hf:zai-org/GLM-5.3-Flash` | hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-ds41-flash-fast` | `fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` | hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-ergo` | `hf:Amazon-FMR/Ergo` | Beta text-only Amazon Ergo, 512k context, 64k max output ($1.00/MTok in, $0.03/MTok cached, $3.00/MTok out) |
 | `syn-glm53` | `hf:zai-org/GLM-5.3` | Beta text-only GLM-5.3, 512k context, 64k max output ($1.40/MTok in, $0.26/MTok cached, $4.40/MTok out) |
 | `syn-glm53-flash` | `hf:zai-org/GLM-5.3-Flash` | Beta vision GLM-5.3-Flash, low-cost ($0.15/MTok in, $0.04/MTok cached, $0.50/MTok out) |

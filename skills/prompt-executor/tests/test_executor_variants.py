@@ -73,6 +73,78 @@ SYNTHETIC_MODELS = {
         "synthetic:hf:thinkingmachines/Inkling-2-Mini",
         "synthetic/hf:thinkingmachines/Inkling-2-Mini",
     ),
+    "synthetic-fast": (
+        "synthetic:fast:syn:large:text",
+        "synthetic/fast:syn:large:text",
+    ),
+    "syn-flash-fast": (
+        "synthetic:fast:syn:small:text",
+        "synthetic/fast:syn:small:text",
+    ),
+    "syn-kimi-fast": (
+        "synthetic:fast:syn:large:vision",
+        "synthetic/fast:syn:large:vision",
+    ),
+    "syn-qwen-fast": (
+        "synthetic:fast:syn:small:vision",
+        "synthetic/fast:syn:small:vision",
+    ),
+    "syn-qwen38-fast": (
+        "synthetic:fast:hf:Qwen/Qwen3.8-27B",
+        "synthetic/fast:hf:Qwen/Qwen3.8-27B",
+    ),
+    "syn-inkling-fast": (
+        "synthetic:fast:hf:thinkingmachines/Inkling-2-Mini",
+        "synthetic/fast:hf:thinkingmachines/Inkling-2-Mini",
+    ),
+    "syn-large-text": (
+        "synthetic:syn:large:text",
+        "synthetic/syn:large:text",
+    ),
+    "syn-small-text": (
+        "synthetic:syn:small:text",
+        "synthetic/syn:small:text",
+    ),
+    "syn-large-vision": (
+        "synthetic:syn:large:vision",
+        "synthetic/syn:large:vision",
+    ),
+    "syn-small-vision": (
+        "synthetic:syn:small:vision",
+        "synthetic/syn:small:vision",
+    ),
+    "syn-large-text-fast": (
+        "synthetic:fast:syn:large:text",
+        "synthetic/fast:syn:large:text",
+    ),
+    "syn-small-text-fast": (
+        "synthetic:fast:syn:small:text",
+        "synthetic/fast:syn:small:text",
+    ),
+    "syn-large-vision-fast": (
+        "synthetic:fast:syn:large:vision",
+        "synthetic/fast:syn:large:vision",
+    ),
+    "syn-small-vision-fast": (
+        "synthetic:fast:syn:small:vision",
+        "synthetic/fast:syn:small:vision",
+    ),
+    "syn-ergo-fast": (
+        "synthetic:fast:hf:Amazon-FMR/Ergo",
+        "synthetic/fast:hf:Amazon-FMR/Ergo",
+    ),
+    "syn-glm53-fast": (
+        "synthetic:fast:hf:zai-org/GLM-5.3",
+        "synthetic/fast:hf:zai-org/GLM-5.3",
+    ),
+    "syn-glm53-flash-fast": (
+        "synthetic:fast:hf:zai-org/GLM-5.3-Flash",
+        "synthetic/fast:hf:zai-org/GLM-5.3-Flash",
+    ),
+    "syn-ds41-flash-fast": (
+        "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    ),
     "syn-ergo": (
         "synthetic:hf:Amazon-FMR/Ergo",
         "synthetic/hf:Amazon-FMR/Ergo",
@@ -709,6 +781,24 @@ EXPECTED_MODEL_KEYS = [
     "syn-qwen",
     "syn-qwen38",
     "syn-inkling",
+    "synthetic-fast",
+    "syn-flash-fast",
+    "syn-kimi-fast",
+    "syn-qwen-fast",
+    "syn-qwen38-fast",
+    "syn-inkling-fast",
+    "syn-large-text",
+    "syn-small-text",
+    "syn-large-vision",
+    "syn-small-vision",
+    "syn-large-text-fast",
+    "syn-small-text-fast",
+    "syn-large-vision-fast",
+    "syn-small-vision-fast",
+    "syn-ergo-fast",
+    "syn-glm53-fast",
+    "syn-glm53-flash-fast",
+    "syn-ds41-flash-fast",
     "syn-ergo",
     "syn-glm53",
     "syn-glm53-flash",
@@ -838,13 +928,13 @@ def test_syn_glm53_generates_synthetic_opencode_command(no_router, tmp_path, mon
     flash = executor.get_cli_info("syn-glm53-flash", repo_root=tmp_path)
     assert flash["model_id"] == "synthetic:hf:zai-org/GLM-5.3-Flash"
 
-@pytest.mark.parametrize("shorthand", ["syn-glm53", "syn-ergo", "syn-qwen38", "syn-inkling"])
+@pytest.mark.parametrize("shorthand", ["syn-glm53", "syn-ergo", "syn-qwen38", "syn-inkling", *[m for m in EXPECTED_MODEL_KEYS if m.endswith("-fast")]])
 
 @pytest.mark.parametrize("variant", ["low", "medium", "high", "xhigh", "max"])
 def test_synthetic_rejects_unverified_reasoning_overrides(no_router, tmp_path, monkeypatch, shorthand, variant):
     monkeypatch.setenv("SYNTHETIC_API_KEY", "test-key")
     with pytest.raises(ValueError, match="[Uu]nsupported|not supported"):
-        executor.get_cli_info("syn-glm53", repo_root=tmp_path, variant=variant)
+        executor.get_cli_info(shorthand, repo_root=tmp_path, variant=variant)
 
 
 def test_syn_glm53_none_omits_override_and_preserves_other_models(no_router, tmp_path, monkeypatch):

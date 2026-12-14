@@ -75,6 +75,24 @@
 | syn-qwen | opencode run --format json -m synthetic/syn:small:vision --pure --agent build | Synthetic floating alias — currently Inkling-2-Mini |
 | syn-qwen38 | opencode run --format json -m synthetic/hf:Qwen/Qwen3.8-27B --pure --agent build | Vision Qwen3.8-27B, 256k context, 64k max output; provider-default reasoning only (no --variant overrides) |
 | syn-inkling | opencode run --format json -m synthetic/hf:thinkingmachines/Inkling-2-Mini --pure --agent build | Vision Inkling-2-Mini, 1000k context, 64k max output; provider-default reasoning only (no --variant overrides) |
+| synthetic-fast | opencode run --format json -m synthetic/fast:syn:large:text --pure --agent build | syn:large:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-flash-fast | opencode run --format json -m synthetic/fast:syn:small:text --pure --agent build | syn:small:text via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-kimi-fast | opencode run --format json -m synthetic/fast:syn:large:vision --pure --agent build | syn:large:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-qwen-fast | opencode run --format json -m synthetic/fast:syn:small:vision --pure --agent build | syn:small:vision via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-qwen38-fast | opencode run --format json -m synthetic/fast:hf:Qwen/Qwen3.8-27B --pure --agent build | hf:Qwen/Qwen3.8-27B via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-inkling-fast | opencode run --format json -m synthetic/fast:hf:thinkingmachines/Inkling-2-Mini --pure --agent build | hf:thinkingmachines/Inkling-2-Mini via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-large-text | opencode run --format json -m synthetic/syn:large:text --pure --agent build | Synthetic floating `syn:large:text` |
+| syn-small-text | opencode run --format json -m synthetic/syn:small:text --pure --agent build | Synthetic floating `syn:small:text` |
+| syn-large-vision | opencode run --format json -m synthetic/syn:large:vision --pure --agent build | Synthetic floating `syn:large:vision` |
+| syn-small-vision | opencode run --format json -m synthetic/syn:small:vision --pure --agent build | Synthetic floating `syn:small:vision` |
+| syn-large-text-fast | opencode run --format json -m synthetic/fast:syn:large:text --pure --agent build | Synthetic floating `fast:syn:large:text` (2× quota) |
+| syn-small-text-fast | opencode run --format json -m synthetic/fast:syn:small:text --pure --agent build | Synthetic floating `fast:syn:small:text` (2× quota) |
+| syn-large-vision-fast | opencode run --format json -m synthetic/fast:syn:large:vision --pure --agent build | Synthetic floating `fast:syn:large:vision` (2× quota) |
+| syn-small-vision-fast | opencode run --format json -m synthetic/fast:syn:small:vision --pure --agent build | Synthetic floating `fast:syn:small:vision` (2× quota) |
+| syn-ergo-fast | opencode run --format json -m synthetic/fast:hf:Amazon-FMR/Ergo --pure --agent build | hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-glm53-fast | opencode run --format json -m synthetic/fast:hf:zai-org/GLM-5.3 --pure --agent build | hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-glm53-flash-fast | opencode run --format json -m synthetic/fast:hf:zai-org/GLM-5.3-Flash --pure --agent build | hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-ds41-flash-fast | opencode run --format json -m synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 --pure --agent build | hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | syn-ergo | opencode run --format json -m synthetic/hf:Amazon-FMR/Ergo --pure --agent build | Beta text-only Amazon Ergo, 512k context, 64k max output; provider-default reasoning only (no --variant overrides) ($1.00/MTok in, $0.03/MTok cached, $3.00/MTok out) |
 | syn-glm53 | opencode run --format json -m synthetic/hf:zai-org/GLM-5.3 --pure --agent build | Beta text-only GLM-5.3, 512k context, 64k max output; provider-default reasoning only (no --variant overrides) ($1.40/MTok in, $0.26/MTok cached, $4.40/MTok out) |
 | syn-glm53-flash | opencode run --format json -m synthetic/hf:zai-org/GLM-5.3-Flash --pure --agent build | Beta vision GLM-5.3-Flash, low-cost ($0.15/MTok in, $0.04/MTok cached, $0.50/MTok out) |
