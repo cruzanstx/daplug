@@ -69,7 +69,7 @@
 | flash | opencode run --format json -m zai/glm-5.3-flash --pure --agent build | Fast multimodal GLM-5.3-Flash via OpenCode (3x quota, reasoning effort max recommended) |
 | glm53-flash | opencode run --format json -m zai/glm-5.3-flash --pure --agent build | Explicit GLM-5.3-Flash pin via OpenCode (3x quota, reasoning effort max recommended) |
 | kimi | opencode run --format json -m opencode/kimi-k2.5 --pure --agent build | Kimi K2.5 via OpenCode |
-| synthetic | opencode run --format json -m synthetic/syn:large:text --pure --agent build | Synthetic floating alias — currently DeepSeek V4.1 Flash 1017 |
+| synthetic | opencode run --format json -m synthetic/syn:large:text --pure --agent build | Synthetic floating alias — Large Text |
 | syn-flash | opencode run --format json -m synthetic/syn:small:text --pure --agent build | Synthetic floating alias — currently GLM-4.7-Flash |
 | syn-kimi | opencode run --format json -m synthetic/syn:large:vision --pure --agent build | Synthetic floating alias — currently Kimi-K3.1-Pro (premium) |
 | syn-qwen | opencode run --format json -m synthetic/syn:small:vision --pure --agent build | Synthetic floating alias — currently Inkling-2-Mini |
@@ -92,12 +92,12 @@
 | syn-ergo-fast | opencode run --format json -m synthetic/fast:hf:Amazon-FMR/Ergo --pure --agent build | hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | syn-glm53-fast | opencode run --format json -m synthetic/fast:hf:zai-org/GLM-5.3 --pure --agent build | hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | syn-glm53-flash-fast | opencode run --format json -m synthetic/fast:hf:zai-org/GLM-5.3-Flash --pure --agent build | hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
-| syn-ds41-flash-fast | opencode run --format json -m synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 --pure --agent build | hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| syn-ds41-flash-fast | opencode run --format json -m synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 --pure --agent build | hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | syn-ergo | opencode run --format json -m synthetic/hf:Amazon-FMR/Ergo --pure --agent build | Beta text-only Amazon Ergo, 512k context, 64k max output; provider-default reasoning only (no --variant overrides) ($1.00/MTok in, $0.03/MTok cached, $3.00/MTok out) |
 | syn-glm53 | opencode run --format json -m synthetic/hf:zai-org/GLM-5.3 --pure --agent build | Beta text-only GLM-5.3, 512k context, 64k max output; provider-default reasoning only (no --variant overrides) ($1.40/MTok in, $0.26/MTok cached, $4.40/MTok out) |
 | syn-glm53-flash | opencode run --format json -m synthetic/hf:zai-org/GLM-5.3-Flash --pure --agent build | Beta vision GLM-5.3-Flash, low-cost ($0.15/MTok in, $0.04/MTok cached, $0.50/MTok out) |
-| syn-ds41-flash | opencode run --format json -m synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 --pure --agent build | DeepSeek V4.1 Flash 1017, vision, tools/structured outputs, reasoning efforts none/low/high/xhigh/max |
-| deepseek | opencode run --format json -m synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 --pure --agent build | Everyday DeepSeek V4.1 Flash 1017 alias, identical route to syn-ds41-flash |
+| syn-ds41-flash | opencode run --format json -m synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 --pure --agent build | DeepSeek V4.1 Flash 1214, vision, tools/structured outputs, reasoning efforts none/low/high/xhigh/max |
+| deepseek | opencode run --format json -m synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 --pure --agent build | Everyday DeepSeek V4.1 Flash 1214 alias, identical route to syn-ds41-flash |
 | opencode | opencode run --format json -m zai/glm-4.7 --pure --agent build | Recommended OpenCode JSON runner |
 | local | opencode run --format json -m lmstudio/qwen3.6-35b-a3b --pure --agent build | Local qwen-coder model with no quota |
 | qwen | opencode run --format json -m lmstudio/qwen3.6-35b-a3b --pure --agent build | Local qwen-coder model with no quota |

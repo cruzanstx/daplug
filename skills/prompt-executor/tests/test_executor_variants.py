@@ -142,8 +142,8 @@ SYNTHETIC_MODELS = {
         "synthetic/fast:hf:zai-org/GLM-5.3-Flash",
     ),
     "syn-ds41-flash-fast": (
-        "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     ),
     "syn-ergo": (
         "synthetic:hf:Amazon-FMR/Ergo",
@@ -158,12 +158,12 @@ SYNTHETIC_MODELS = {
         "synthetic/hf:zai-org/GLM-5.3-Flash",
     ),
     "syn-ds41-flash": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     ),
     "deepseek": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     ),
 }
 
@@ -205,7 +205,7 @@ def test_deepseek_shorthands_build_opencode_commands(no_router, tmp_path, monkey
         "--format",
         "json",
         "-m",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "--pure",
         "--agent",
         "build",
@@ -213,7 +213,7 @@ def test_deepseek_shorthands_build_opencode_commands(no_router, tmp_path, monkey
     for shorthand in ("syn-ds41-flash", "deepseek"):
         info = executor.get_cli_info(shorthand, repo_root=tmp_path)
         assert info["selected_cli"] == "opencode", shorthand
-        assert info["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017", shorthand
+        assert info["model_id"] == "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214", shorthand
         assert info["command"] == expected_command, shorthand
         assert info["stdin_mode"] == "arg", shorthand
 
@@ -230,7 +230,7 @@ def test_deepseek_shorthands_insert_variant_before_pure(no_router, tmp_path, mon
                 "--format",
                 "json",
                 "-m",
-                "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+                "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
                 "--variant",
                 variant,
                 "--pure",

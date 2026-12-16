@@ -133,8 +133,8 @@ If user chooses "Run prompt now", run `npx cclimits --json 2>/dev/null`, summari
   88. syn-ergo - Synthetic Amazon Ergo beta text-only
   89. syn-glm53 - Synthetic GLM-5.3 beta text-only
   90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
-  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1017 vision
-  92. deepseek - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
+  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
+  92. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
   93. local - local qwen3.6-35b-a3b, no quota
@@ -289,8 +289,8 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   88. syn-ergo - Synthetic Amazon Ergo beta text-only
   89. syn-glm53 - Synthetic GLM-5.3 beta text-only
   90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
-  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1017 vision
-  92. deepseek - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
+  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
+  92. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
   93. local - local qwen3.6-35b-a3b, no quota
@@ -446,8 +446,8 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   88. syn-ergo - Synthetic Amazon Ergo beta text-only
   89. syn-glm53 - Synthetic GLM-5.3 beta text-only
   90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
-  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1017 vision
-  92. deepseek - Synthetic DeepSeek V4.1 Flash 1017 (alias of syn-ds41-flash)
+  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
+  92. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
   93. local - local qwen3.6-35b-a3b, no quota

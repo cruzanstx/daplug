@@ -107,8 +107,8 @@ SYNTHETIC_ROUTER_MODELS = {
         "synthetic/fast:hf:zai-org/GLM-5.3-Flash",
     ),
     "syn-ds41-flash-fast": (
-        "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "synthetic/fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     ),
     "syn-ergo": (
         "synthetic:hf:Amazon-FMR/Ergo",
@@ -123,12 +123,12 @@ SYNTHETIC_ROUTER_MODELS = {
         "synthetic/hf:zai-org/GLM-5.3-Flash",
     ),
     "syn-ds41-flash": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     ),
     "deepseek": (
-        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "synthetic/hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     ),
 }
 

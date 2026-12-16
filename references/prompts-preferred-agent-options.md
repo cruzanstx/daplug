@@ -66,7 +66,7 @@
 - `flash` - Z.AI GLM-5.3-Flash via OpenCode (multimodal, 1M context, 3x quota)
 - `glm53-flash` - Z.AI GLM-5.3-Flash via OpenCode (versioned alias of flash; multimodal, 1M context, 3x quota)
 - `kimi` - Kimi K2.5 via OpenCode
-- `synthetic` - DeepSeek V4.1 Flash 1017 (currently) via Synthetic floating alias `syn:large:text` / OpenCode
+- `synthetic` - Large Text via Synthetic floating alias `syn:large:text` / OpenCode
 - `syn-flash` - GLM-4.7-Flash (currently) via Synthetic floating alias `syn:small:text` / OpenCode
 - `syn-kimi` - Kimi-K3.1-Pro (currently) via Synthetic floating alias `syn:large:vision` / OpenCode (premium)
 - `syn-qwen` - Inkling-2-Mini (currently) via Synthetic floating alias `syn:small:vision` / OpenCode
@@ -89,12 +89,12 @@
 - `syn-ergo-fast` - hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
 - `syn-glm53-fast` - hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
 - `syn-glm53-flash-fast` - hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
-- `syn-ds41-flash-fast` - hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
+- `syn-ds41-flash-fast` - hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning
 - `syn-ergo` - Amazon Ergo via Synthetic / OpenCode (beta, text-only, 512k context)
 - `syn-glm53` - GLM-5.3 via Synthetic / OpenCode (beta, text-only, 512k context)
 - `syn-glm53-flash` - GLM-5.3-Flash via Synthetic / OpenCode (beta, vision, low-cost)
-- `syn-ds41-flash` - DeepSeek V4.1 Flash 1017 via Synthetic / OpenCode (vision, 512k context, 64k max output)
-- `deepseek` - DeepSeek V4.1 Flash 1017 via Synthetic / OpenCode (everyday alias of syn-ds41-flash)
+- `syn-ds41-flash` - DeepSeek V4.1 Flash 1214 via Synthetic / OpenCode (vision, 512k context, 64k max output)
+- `deepseek` - DeepSeek V4.1 Flash 1214 via Synthetic / OpenCode (everyday alias of syn-ds41-flash)
 - `opencode` - OpenCode runner with Z.AI GLM-4.7
 - `local` - Local qwen3.6-35b-a3b via opencode + LMStudio
 - `qwen` - Qwen via opencode + LMStudio

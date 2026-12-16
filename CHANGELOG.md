@@ -2,6 +2,10 @@
 
 All notable changes to daplug are documented here.
 
+## [0.40.26] - 2026-12-15
+
+- Retarget `deepseek`, `syn-ds41-flash` and `syn-ds41-flash-fast` to DeepSeek V4.1 Flash 1214. Keep Synthetic Large Text floating and remove the outdated version from its labels.
+
 ## [0.40.25] - 2026-12-14
 
 - Add `syn-large-text`, `syn-small-text`, `syn-large-vision` and `syn-small-vision`, each with a `-fast` counterpart. Existing shorthands and defaults are unchanged.

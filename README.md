@@ -757,7 +757,7 @@ Synthetic shorthands route through OpenCode's `synthetic` provider and require `
 
 | Shorthand | Model | Best For |
 |-----------|-------|----------|
-| `synthetic` | `syn:large:text` | Synthetic floating alias — currently DeepSeek V4.1 Flash 1017 |
+| `synthetic` | `syn:large:text` | Synthetic floating alias — Large Text |
 | `syn-flash` | `syn:small:text` | Synthetic floating alias — currently GLM-4.7-Flash |
 | `syn-kimi` | `syn:large:vision` | Synthetic floating alias — currently Kimi-K3.1-Pro (premium) |
 | `syn-qwen` | `syn:small:vision` | Synthetic floating alias — currently Inkling-2-Mini |
@@ -780,12 +780,12 @@ Synthetic shorthands route through OpenCode's `synthetic` provider and require `
 | `syn-ergo-fast` | `fast:hf:Amazon-FMR/Ergo` | hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-glm53-fast` | `fast:hf:zai-org/GLM-5.3` | hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-glm53-flash-fast` | `fast:hf:zai-org/GLM-5.3-Flash` | hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
-| `syn-ds41-flash-fast` | `fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` | hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-ds41-flash-fast` | `fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214` | hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-ergo` | `hf:Amazon-FMR/Ergo` | Beta text-only Amazon Ergo, 512k context, 64k max output ($1.00/MTok in, $0.03/MTok cached, $3.00/MTok out) |
 | `syn-glm53` | `hf:zai-org/GLM-5.3` | Beta text-only GLM-5.3, 512k context, 64k max output ($1.40/MTok in, $0.26/MTok cached, $4.40/MTok out) |
 | `syn-glm53-flash` | `hf:zai-org/GLM-5.3-Flash` | Beta vision GLM-5.3-Flash, low-cost ($0.15/MTok in, $0.04/MTok cached, $0.50/MTok out) |
-| `syn-ds41-flash` | `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` | DeepSeek V4.1 Flash 1017, vision, 512k context, tools/structured outputs, reasoning efforts none/low/high/xhigh/max |
-| `deepseek` | `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` | Everyday DeepSeek V4.1 Flash 1017 alias (vision, 512k context, identical route to syn-ds41-flash) |
+| `syn-ds41-flash` | `hf:deepseek-ai/DeepSeek-V4.1-Flash-1214` | DeepSeek V4.1 Flash 1214, vision, 512k context, tools/structured outputs, reasoning efforts none/low/high/xhigh/max |
+| `deepseek` | `hf:deepseek-ai/DeepSeek-V4.1-Flash-1214` | Everyday DeepSeek V4.1 Flash 1214 alias (vision, 512k context, identical route to syn-ds41-flash) |
 
 #### Local
 

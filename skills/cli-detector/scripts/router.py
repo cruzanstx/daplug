@@ -335,7 +335,7 @@ _SHORTHAND: dict[str, _ModelRequest] = {
     "syn-ds41-flash-fast": _ModelRequest(
         "syn-ds41-flash-fast",
         family="synthetic",
-        model_id="synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        model_id="synthetic:fast:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
         force_cli="opencode",
         strict_cli=True,
     ),
@@ -369,14 +369,14 @@ _SHORTHAND: dict[str, _ModelRequest] = {
     "syn-ds41-flash": _ModelRequest(
         "syn-ds41-flash",
         family="synthetic",
-        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
         force_cli="opencode",
         strict_cli=True,
     ),
     "deepseek": _ModelRequest(
         "deepseek",
         family="synthetic",
-        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        model_id="synthetic:hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
         force_cli="opencode",
         strict_cli=True,
     ),

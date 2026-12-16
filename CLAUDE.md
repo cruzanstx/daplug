@@ -220,7 +220,7 @@ Location: `{git_root}/prompts/` (active) and `{git_root}/prompts/completed/` (ar
 | `flash` | opencode | GLM-5.3-Flash via OpenCode (multimodal vision, 1M context, 3x Coding Plan quota vs GLM-5.3) |
 | `glm53-flash` | opencode | GLM-5.3-Flash via OpenCode (versioned alias of flash; multimodal vision, 1M context, 3x quota vs GLM-5.3) |
 | `kimi` | opencode | Kimi K2.5 via OpenCode |
-| `synthetic` | opencode | Synthetic floating alias `syn:large:text` — currently DeepSeek V4.1 Flash 1017 (was GLM-5.2 when labeled). Synthetic floating alias — binding is server-side and can change without a daplug release. Re-verify with the probe in scripts/models.json docs (chat-completion response `model` field).  |
+| `synthetic` | opencode | Synthetic floating alias `syn:large:text` — binding is server-side and can change without a daplug release. Re-verify with the probe in scripts/models.json docs (chat-completion response `model` field).  |
 | `syn-flash` | opencode | Synthetic floating alias `syn:small:text` — currently GLM-4.7-Flash (verified 2026-09-29). Synthetic floating alias — binding is server-side and can change without a daplug release. Re-verify with the probe in scripts/models.json docs (chat-completion response `model` field).  |
 | `syn-kimi` | opencode | Synthetic floating alias `syn:large:vision` — currently Kimi-K3.1-Pro (premium). Synthetic floating alias — binding is server-side and can change without a daplug release. Re-verify with the probe in scripts/models.json docs (chat-completion response `model` field).  |
 | `syn-qwen` | opencode | Synthetic floating alias `syn:small:vision` — currently Inkling-2-Mini (legacy name; use `syn-qwen38` for Qwen). Synthetic floating alias — binding is server-side and can change without a daplug release. Re-verify with the probe in scripts/models.json docs (chat-completion response `model` field).  |
@@ -243,12 +243,12 @@ Location: `{git_root}/prompts/` (active) and `{git_root}/prompts/completed/` (ar
 | `syn-ergo-fast` | opencode | hf:Amazon-FMR/Ergo via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-glm53-fast` | opencode | hf:zai-org/GLM-5.3 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-glm53-flash-fast` | opencode | hf:zai-org/GLM-5.3-Flash via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
-| `syn-ds41-flash-fast` | opencode | hf:deepseek-ai/DeepSeek-V4.1-Flash-1017 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
+| `syn-ds41-flash-fast` | opencode | hf:deepseek-ai/DeepSeek-V4.1-Flash-1214 via Synthetic Fast (2× quota, eligible plans only); provider-default reasoning |
 | `syn-ergo` | opencode | Amazon Ergo via Synthetic (`hf:Amazon-FMR/Ergo`, beta, text-only, 512k context, 64k max output) |
 | `syn-glm53` | opencode | GLM-5.3 via Synthetic (`hf:zai-org/GLM-5.3`, beta, text-only, 512k context, 64k max output) |
 | `syn-glm53-flash` | opencode | GLM-5.3-Flash via Synthetic (`hf:zai-org/GLM-5.3-Flash`, beta, vision, low-cost) |
-| `syn-ds41-flash` | opencode | DeepSeek V4.1 Flash 1017 via Synthetic (`hf:deepseek-ai/DeepSeek-V4.1-Flash-1017`, vision, 512k context, 64k max output) |
-| `deepseek` | opencode | DeepSeek V4.1 Flash 1017 via Synthetic (everyday alias of syn-ds41-flash; `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017`, vision, 512k context, 64k max output) |
+| `syn-ds41-flash` | opencode | DeepSeek V4.1 Flash 1214 via Synthetic (`hf:deepseek-ai/DeepSeek-V4.1-Flash-1214`, vision, 512k context, 64k max output) |
+| `deepseek` | opencode | DeepSeek V4.1 Flash 1214 via Synthetic (everyday alias of syn-ds41-flash; `hf:deepseek-ai/DeepSeek-V4.1-Flash-1214`, vision, 512k context, 64k max output) |
 | `opencode` | opencode | GLM-4.7 via OpenCode (recommended; JSON output) |
 | `local` | opencode | qwen3.6-35b-a3b via LMStudio (opencode default, --cli codex for legacy) |
 | `qwen` | opencode | qwen3.6-35b-a3b via LMStudio (opencode default, --cli codex for legacy) |
