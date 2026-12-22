@@ -38,114 +38,116 @@ If user chooses "Run prompt now", run `npx cclimits --json 2>/dev/null`, summari
   1. claude - sub-agent in current context
   2. cc-sonnet - Claude Code CLI Sonnet 5.5
   3. cc-opus - floating Opus alias, currently Opus 5.5
-  4. fable - floating Fable alias, currently Fable 5.2
-  5. fable52 - Fable 5.2 explicit pin, 1M context
-  6. fable51 - Fable 5.1 explicit pin, 1M context
+  4. opus56 - Claude Code CLI Opus 5.6
+  5. sonnet56 - Claude Code CLI Sonnet 5.6
+  6. fable - floating Fable alias, currently Fable 5.2
+  7. fable52 - Fable 5.2 explicit pin, 1M context
+  8. fable51 - Fable 5.1 explicit pin, 1M context
 
   **Codex (OpenAI):** {usage status}
-  7. codex - {X}% used - gpt-5.6-terra standard
-  8. codex-spark - {X}% used - fast/low-cost coding tier
-  9. codex-high - {X}% used - higher reasoning
-  10. codex-xhigh - {X}% used - maximum reasoning
-  11. sol - {X}% used - gpt-6.2-sol frontier tier
-  12. terra - {X}% used - gpt-5.6-terra balanced tier
-  13. luna - {X}% used - gpt-6-luna fast/affordable tier
-  14. astra - {X}% used - gpt-6.3-astra explicit shorthand
-  15. gpt54 - {X}% used - gpt-5.4 explicit shorthand
-  16. gpt54-high - {X}% used - deep reasoning
-  17. gpt54-xhigh - {X}% used - maximum reasoning
-  18. gpt55 - {X}% used - gpt-5.5 explicit shorthand
-  19. gpt55-high - {X}% used - deep reasoning
-  20. gpt55-xhigh - {X}% used - maximum reasoning
-  21. gpt52 - {X}% used - planning, research, analysis
-  22. gpt52-high - {X}% used - deep reasoning
-  23. gpt52-xhigh - {X}% used - maximum reasoning (30+ min tasks)
+  9. codex - {X}% used - gpt-5.6-terra standard
+  10. codex-spark - {X}% used - fast/low-cost coding tier
+  11. codex-high - {X}% used - higher reasoning
+  12. codex-xhigh - {X}% used - maximum reasoning
+  13. sol - {X}% used - gpt-6.2-sol frontier tier
+  14. terra - {X}% used - gpt-5.6-terra balanced tier
+  15. luna - {X}% used - gpt-6-luna fast/affordable tier
+  16. astra - {X}% used - gpt-6.3-astra explicit shorthand
+  17. gpt54 - {X}% used - gpt-5.4 explicit shorthand
+  18. gpt54-high - {X}% used - deep reasoning
+  19. gpt54-xhigh - {X}% used - maximum reasoning
+  20. gpt55 - {X}% used - gpt-5.5 explicit shorthand
+  21. gpt55-high - {X}% used - deep reasoning
+  22. gpt55-xhigh - {X}% used - maximum reasoning
+  23. gpt52 - {X}% used - planning, research, analysis
+  24. gpt52-high - {X}% used - deep reasoning
+  25. gpt52-xhigh - {X}% used - maximum reasoning (30+ min tasks)
 
   **Gemini (Google):** {show each model's usage}
-  24. gemini - {X}% used - 3.8-flash High via Antigravity, default Gemini shorthand
-  25. gemini-high - {X}% used - 2.5-pro
-  26. gemini-xhigh - {X}% used - 3-pro preview
-  27. gemini25pro - {X}% used - 2.5-pro, stable/capable
-  28. gemini25flash - {X}% used - 2.5-flash, fast/cost-effective
-  29. gemini25lite - {X}% used - 2.5-flash-lite, fastest
-  30. gemini3flash - {X}% used - 3-flash explicit
-  31. gemini3pro - {X}% used - 3-pro, most capable
-  32. gemini31pro - {X}% used - 3.1 Pro Preview if available
-  33. gemini37 - {X}% used - 3.8-flash High, default 3.7 Flash alias
-  34. gemini37-high - {X}% used - 3.8-flash High, latest deep reasoning
-  35. gemini37-medium - {X}% used - 3.8-flash Medium, latest balanced Flash
-  36. gemini37-low - {X}% used - 3.8-flash Low, latest fast tier
-  37. argon - {X}% used - Argon High, AGY only
-  38. argon-high - {X}% used - Argon High, AGY only
-  39. argon-medium - {X}% used - Argon Medium, AGY only
-  40. argon-low - {X}% used - Argon Low, AGY only
-  41. carbon - {X}% used - Carbon High, AGY only
-  42. carbon-high - {X}% used - Carbon High, AGY only
-  43. carbon-medium - {X}% used - Carbon Medium, AGY only
-  44. carbon-low - {X}% used - Carbon Low, AGY only
-  45. hydrogen - {X}% used - Hydrogen High, AGY only
-  46. hydrogen-xhigh - {X}% used - Hydrogen XHigh, AGY only
-  47. hydrogen-high - {X}% used - Hydrogen High, AGY only
-  48. hydrogen-medium - {X}% used - Hydrogen Medium, AGY only
-  49. hydrogen-low - {X}% used - Hydrogen Low, AGY only
-  50. neon - {X}% used - Neon High, AGY only
-  51. neon-xhigh - {X}% used - Neon XHigh, AGY only
-  52. neon-high - {X}% used - Neon High, AGY only
-  53. neon-medium - {X}% used - Neon Medium, AGY only
-  54. neon-low - {X}% used - Neon Low, AGY only
-  55. agy - {X}% used - 3.8-flash High, default agy shorthand
+  26. gemini - {X}% used - 3.8-flash High via Antigravity, default Gemini shorthand
+  27. gemini-high - {X}% used - 2.5-pro
+  28. gemini-xhigh - {X}% used - 3-pro preview
+  29. gemini25pro - {X}% used - 2.5-pro, stable/capable
+  30. gemini25flash - {X}% used - 2.5-flash, fast/cost-effective
+  31. gemini25lite - {X}% used - 2.5-flash-lite, fastest
+  32. gemini3flash - {X}% used - 3-flash explicit
+  33. gemini3pro - {X}% used - 3-pro, most capable
+  34. gemini31pro - {X}% used - 3.1 Pro Preview if available
+  35. gemini37 - {X}% used - 3.8-flash High, default 3.7 Flash alias
+  36. gemini37-high - {X}% used - 3.8-flash High, latest deep reasoning
+  37. gemini37-medium - {X}% used - 3.8-flash Medium, latest balanced Flash
+  38. gemini37-low - {X}% used - 3.8-flash Low, latest fast tier
+  39. argon - {X}% used - Argon High, AGY only
+  40. argon-high - {X}% used - Argon High, AGY only
+  41. argon-medium - {X}% used - Argon Medium, AGY only
+  42. argon-low - {X}% used - Argon Low, AGY only
+  43. carbon - {X}% used - Carbon High, AGY only
+  44. carbon-high - {X}% used - Carbon High, AGY only
+  45. carbon-medium - {X}% used - Carbon Medium, AGY only
+  46. carbon-low - {X}% used - Carbon Low, AGY only
+  47. hydrogen - {X}% used - Hydrogen High, AGY only
+  48. hydrogen-xhigh - {X}% used - Hydrogen XHigh, AGY only
+  49. hydrogen-high - {X}% used - Hydrogen High, AGY only
+  50. hydrogen-medium - {X}% used - Hydrogen Medium, AGY only
+  51. hydrogen-low - {X}% used - Hydrogen Low, AGY only
+  52. neon - {X}% used - Neon High, AGY only
+  53. neon-xhigh - {X}% used - Neon XHigh, AGY only
+  54. neon-high - {X}% used - Neon High, AGY only
+  55. neon-medium - {X}% used - Neon Medium, AGY only
+  56. neon-low - {X}% used - Neon Low, AGY only
+  57. agy - {X}% used - 3.8-flash High, default agy shorthand
 
   **Z.AI / OpenCode:** {usage status}
-  56. zai - {X}% used - Z.AI GLM-4.7
-  57. glm5 - {X}% used - Z.AI GLM-5.3 latest alias
-  58. glm52 - {X}% used - Z.AI GLM-5.2 explicit pin
-  59. glm53 - {X}% used - Z.AI GLM-5.3 explicit pin
-  60. flash - {X}% used - Z.AI GLM-5.3-Flash multimodal, 3x quota, reasoning max
-  61. glm53-flash - {X}% used - Z.AI GLM-5.3-Flash versioned alias of flash
-  62. kimi - {X}% used - Kimi K2.5 via OpenCode
-  63. opencode - {X}% used - OpenCode GLM-4.7
+  58. zai - {X}% used - Z.AI GLM-4.7
+  59. glm5 - {X}% used - Z.AI GLM-5.3 latest alias
+  60. glm52 - {X}% used - Z.AI GLM-5.2 explicit pin
+  61. glm53 - {X}% used - Z.AI GLM-5.3 explicit pin
+  62. flash - {X}% used - Z.AI GLM-5.3-Flash multimodal, 3x quota, reasoning max
+  63. glm53-flash - {X}% used - Z.AI GLM-5.3-Flash versioned alias of flash
+  64. kimi - {X}% used - Kimi K2.5 via OpenCode
+  65. opencode - {X}% used - OpenCode GLM-4.7
 
   **Synthetic:** {requests}/{limit} requests
-  64. synthetic - Synthetic floating (currently DS V4.1 Flash)
-  65. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
-  67. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
-  68. syn-qwen38 - Synthetic Qwen3.8-27B vision
-  69. syn-inkling - Synthetic Inkling-2-Mini vision
-  70. synthetic-fast - Fast (2× quota)
-  71. syn-flash-fast - Fast (2× quota)
-  72. syn-kimi-fast - Fast (2× quota)
-  73. syn-qwen-fast - Fast (2× quota)
-  74. syn-qwen38-fast - Fast (2× quota)
-  75. syn-inkling-fast - Fast (2× quota)
-  76. syn-large-text - Floating
-  77. syn-small-text - Floating
-  78. syn-large-vision - Floating
-  79. syn-small-vision - Floating
-  80. syn-large-text-fast - Floating, 2× quota
-  81. syn-small-text-fast - Floating, 2× quota
-  82. syn-large-vision-fast - Floating, 2× quota
-  83. syn-small-vision-fast - Floating, 2× quota
-  84. syn-ergo-fast - Fast (2× quota)
-  85. syn-glm53-fast - Fast (2× quota)
-  86. syn-glm53-flash-fast - Fast (2× quota)
-  87. syn-ds41-flash-fast - Fast (2× quota)
-  88. syn-ergo - Synthetic Amazon Ergo beta text-only
-  89. syn-glm53 - Synthetic GLM-5.3 beta text-only
-  90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
-  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
-  92. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
+  66. synthetic - Synthetic floating (currently DS V4.1 Flash)
+  67. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
+  68. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  69. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
+  70. syn-qwen38 - Synthetic Qwen3.8-27B vision
+  71. syn-inkling - Synthetic Inkling-2-Mini vision
+  72. synthetic-fast - Fast (2× quota)
+  73. syn-flash-fast - Fast (2× quota)
+  74. syn-kimi-fast - Fast (2× quota)
+  75. syn-qwen-fast - Fast (2× quota)
+  76. syn-qwen38-fast - Fast (2× quota)
+  77. syn-inkling-fast - Fast (2× quota)
+  78. syn-large-text - Floating
+  79. syn-small-text - Floating
+  80. syn-large-vision - Floating
+  81. syn-small-vision - Floating
+  82. syn-large-text-fast - Floating, 2× quota
+  83. syn-small-text-fast - Floating, 2× quota
+  84. syn-large-vision-fast - Floating, 2× quota
+  85. syn-small-vision-fast - Floating, 2× quota
+  86. syn-ergo-fast - Fast (2× quota)
+  87. syn-glm53-fast - Fast (2× quota)
+  88. syn-glm53-flash-fast - Fast (2× quota)
+  89. syn-ds41-flash-fast - Fast (2× quota)
+  90. syn-ergo - Synthetic Amazon Ergo beta text-only
+  91. syn-glm53 - Synthetic GLM-5.3 beta text-only
+  92. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
+  93. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
+  94. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
-  93. local - local qwen3.6-35b-a3b, no quota
-  94. qwen - local qwen3.6-35b-a3b, no quota
-  95. devstral - local Devstral, no quota
-  96. glm-local - local GLM-4.7 Flash, no quota
-  97. qwen-small - local qwen3-4b, no quota
-  98. qwen36 - local qwen3.6-35b-a3b, no quota
-  99. qwen36-27b - local qwen3.6-27b, no quota
+  95. local - local qwen3.6-35b-a3b, no quota
+  96. qwen - local qwen3.6-35b-a3b, no quota
+  97. devstral - local Devstral, no quota
+  98. glm-local - local GLM-4.7 Flash, no quota
+  99. qwen-small - local qwen3-4b, no quota
+  100. qwen36 - local qwen3.6-35b-a3b, no quota
+  101. qwen36-27b - local qwen3.6-27b, no quota
 
-  Choose (1-99), or type model with flags (e.g., 'codex --worktree --loop'): _
+  Choose (1-101), or type model with flags (e.g., 'codex --worktree --loop'): _
 <!-- END GENERATED: create-prompt-selection-menu -->
 
 After selection:
@@ -194,114 +196,116 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   1. claude - sub-agent in current context
   2. cc-sonnet - Claude Code CLI Sonnet 5.5
   3. cc-opus - floating Opus alias, currently Opus 5.5
-  4. fable - floating Fable alias, currently Fable 5.2
-  5. fable52 - Fable 5.2 explicit pin, 1M context
-  6. fable51 - Fable 5.1 explicit pin, 1M context
+  4. opus56 - Claude Code CLI Opus 5.6
+  5. sonnet56 - Claude Code CLI Sonnet 5.6
+  6. fable - floating Fable alias, currently Fable 5.2
+  7. fable52 - Fable 5.2 explicit pin, 1M context
+  8. fable51 - Fable 5.1 explicit pin, 1M context
 
   **Codex (OpenAI):** {usage status}
-  7. codex - {X}% used - gpt-5.6-terra standard
-  8. codex-spark - {X}% used - fast/low-cost coding tier
-  9. codex-high - {X}% used - higher reasoning
-  10. codex-xhigh - {X}% used - maximum reasoning
-  11. sol - {X}% used - gpt-6.2-sol frontier tier
-  12. terra - {X}% used - gpt-5.6-terra balanced tier
-  13. luna - {X}% used - gpt-6-luna fast/affordable tier
-  14. astra - {X}% used - gpt-6.3-astra explicit shorthand
-  15. gpt54 - {X}% used - gpt-5.4 explicit shorthand
-  16. gpt54-high - {X}% used - deep reasoning
-  17. gpt54-xhigh - {X}% used - maximum reasoning
-  18. gpt55 - {X}% used - gpt-5.5 explicit shorthand
-  19. gpt55-high - {X}% used - deep reasoning
-  20. gpt55-xhigh - {X}% used - maximum reasoning
-  21. gpt52 - {X}% used - planning, research, analysis
-  22. gpt52-high - {X}% used - deep reasoning
-  23. gpt52-xhigh - {X}% used - maximum reasoning (30+ min tasks)
+  9. codex - {X}% used - gpt-5.6-terra standard
+  10. codex-spark - {X}% used - fast/low-cost coding tier
+  11. codex-high - {X}% used - higher reasoning
+  12. codex-xhigh - {X}% used - maximum reasoning
+  13. sol - {X}% used - gpt-6.2-sol frontier tier
+  14. terra - {X}% used - gpt-5.6-terra balanced tier
+  15. luna - {X}% used - gpt-6-luna fast/affordable tier
+  16. astra - {X}% used - gpt-6.3-astra explicit shorthand
+  17. gpt54 - {X}% used - gpt-5.4 explicit shorthand
+  18. gpt54-high - {X}% used - deep reasoning
+  19. gpt54-xhigh - {X}% used - maximum reasoning
+  20. gpt55 - {X}% used - gpt-5.5 explicit shorthand
+  21. gpt55-high - {X}% used - deep reasoning
+  22. gpt55-xhigh - {X}% used - maximum reasoning
+  23. gpt52 - {X}% used - planning, research, analysis
+  24. gpt52-high - {X}% used - deep reasoning
+  25. gpt52-xhigh - {X}% used - maximum reasoning (30+ min tasks)
 
   **Gemini (Google):** {show each model's usage}
-  24. gemini - {X}% used - 3.8-flash High via Antigravity, default Gemini shorthand
-  25. gemini-high - {X}% used - 2.5-pro
-  26. gemini-xhigh - {X}% used - 3-pro preview
-  27. gemini25pro - {X}% used - 2.5-pro, stable/capable
-  28. gemini25flash - {X}% used - 2.5-flash, fast/cost-effective
-  29. gemini25lite - {X}% used - 2.5-flash-lite, fastest
-  30. gemini3flash - {X}% used - 3-flash explicit
-  31. gemini3pro - {X}% used - 3-pro, most capable
-  32. gemini31pro - {X}% used - 3.1 Pro Preview if available
-  33. gemini37 - {X}% used - 3.8-flash High, default 3.7 Flash alias
-  34. gemini37-high - {X}% used - 3.8-flash High, latest deep reasoning
-  35. gemini37-medium - {X}% used - 3.8-flash Medium, latest balanced Flash
-  36. gemini37-low - {X}% used - 3.8-flash Low, latest fast tier
-  37. argon - {X}% used - Argon High, AGY only
-  38. argon-high - {X}% used - Argon High, AGY only
-  39. argon-medium - {X}% used - Argon Medium, AGY only
-  40. argon-low - {X}% used - Argon Low, AGY only
-  41. carbon - {X}% used - Carbon High, AGY only
-  42. carbon-high - {X}% used - Carbon High, AGY only
-  43. carbon-medium - {X}% used - Carbon Medium, AGY only
-  44. carbon-low - {X}% used - Carbon Low, AGY only
-  45. hydrogen - {X}% used - Hydrogen High, AGY only
-  46. hydrogen-xhigh - {X}% used - Hydrogen XHigh, AGY only
-  47. hydrogen-high - {X}% used - Hydrogen High, AGY only
-  48. hydrogen-medium - {X}% used - Hydrogen Medium, AGY only
-  49. hydrogen-low - {X}% used - Hydrogen Low, AGY only
-  50. neon - {X}% used - Neon High, AGY only
-  51. neon-xhigh - {X}% used - Neon XHigh, AGY only
-  52. neon-high - {X}% used - Neon High, AGY only
-  53. neon-medium - {X}% used - Neon Medium, AGY only
-  54. neon-low - {X}% used - Neon Low, AGY only
-  55. agy - {X}% used - 3.8-flash High, default agy shorthand
+  26. gemini - {X}% used - 3.8-flash High via Antigravity, default Gemini shorthand
+  27. gemini-high - {X}% used - 2.5-pro
+  28. gemini-xhigh - {X}% used - 3-pro preview
+  29. gemini25pro - {X}% used - 2.5-pro, stable/capable
+  30. gemini25flash - {X}% used - 2.5-flash, fast/cost-effective
+  31. gemini25lite - {X}% used - 2.5-flash-lite, fastest
+  32. gemini3flash - {X}% used - 3-flash explicit
+  33. gemini3pro - {X}% used - 3-pro, most capable
+  34. gemini31pro - {X}% used - 3.1 Pro Preview if available
+  35. gemini37 - {X}% used - 3.8-flash High, default 3.7 Flash alias
+  36. gemini37-high - {X}% used - 3.8-flash High, latest deep reasoning
+  37. gemini37-medium - {X}% used - 3.8-flash Medium, latest balanced Flash
+  38. gemini37-low - {X}% used - 3.8-flash Low, latest fast tier
+  39. argon - {X}% used - Argon High, AGY only
+  40. argon-high - {X}% used - Argon High, AGY only
+  41. argon-medium - {X}% used - Argon Medium, AGY only
+  42. argon-low - {X}% used - Argon Low, AGY only
+  43. carbon - {X}% used - Carbon High, AGY only
+  44. carbon-high - {X}% used - Carbon High, AGY only
+  45. carbon-medium - {X}% used - Carbon Medium, AGY only
+  46. carbon-low - {X}% used - Carbon Low, AGY only
+  47. hydrogen - {X}% used - Hydrogen High, AGY only
+  48. hydrogen-xhigh - {X}% used - Hydrogen XHigh, AGY only
+  49. hydrogen-high - {X}% used - Hydrogen High, AGY only
+  50. hydrogen-medium - {X}% used - Hydrogen Medium, AGY only
+  51. hydrogen-low - {X}% used - Hydrogen Low, AGY only
+  52. neon - {X}% used - Neon High, AGY only
+  53. neon-xhigh - {X}% used - Neon XHigh, AGY only
+  54. neon-high - {X}% used - Neon High, AGY only
+  55. neon-medium - {X}% used - Neon Medium, AGY only
+  56. neon-low - {X}% used - Neon Low, AGY only
+  57. agy - {X}% used - 3.8-flash High, default agy shorthand
 
   **Z.AI / OpenCode:** {usage status}
-  56. zai - {X}% used - Z.AI GLM-4.7
-  57. glm5 - {X}% used - Z.AI GLM-5.3 latest alias
-  58. glm52 - {X}% used - Z.AI GLM-5.2 explicit pin
-  59. glm53 - {X}% used - Z.AI GLM-5.3 explicit pin
-  60. flash - {X}% used - Z.AI GLM-5.3-Flash multimodal, 3x quota, reasoning max
-  61. glm53-flash - {X}% used - Z.AI GLM-5.3-Flash versioned alias of flash
-  62. kimi - {X}% used - Kimi K2.5 via OpenCode
-  63. opencode - {X}% used - OpenCode GLM-4.7
+  58. zai - {X}% used - Z.AI GLM-4.7
+  59. glm5 - {X}% used - Z.AI GLM-5.3 latest alias
+  60. glm52 - {X}% used - Z.AI GLM-5.2 explicit pin
+  61. glm53 - {X}% used - Z.AI GLM-5.3 explicit pin
+  62. flash - {X}% used - Z.AI GLM-5.3-Flash multimodal, 3x quota, reasoning max
+  63. glm53-flash - {X}% used - Z.AI GLM-5.3-Flash versioned alias of flash
+  64. kimi - {X}% used - Kimi K2.5 via OpenCode
+  65. opencode - {X}% used - OpenCode GLM-4.7
 
   **Synthetic:** {requests}/{limit} requests
-  64. synthetic - Synthetic floating (currently DS V4.1 Flash)
-  65. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
-  67. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
-  68. syn-qwen38 - Synthetic Qwen3.8-27B vision
-  69. syn-inkling - Synthetic Inkling-2-Mini vision
-  70. synthetic-fast - Fast (2× quota)
-  71. syn-flash-fast - Fast (2× quota)
-  72. syn-kimi-fast - Fast (2× quota)
-  73. syn-qwen-fast - Fast (2× quota)
-  74. syn-qwen38-fast - Fast (2× quota)
-  75. syn-inkling-fast - Fast (2× quota)
-  76. syn-large-text - Floating
-  77. syn-small-text - Floating
-  78. syn-large-vision - Floating
-  79. syn-small-vision - Floating
-  80. syn-large-text-fast - Floating, 2× quota
-  81. syn-small-text-fast - Floating, 2× quota
-  82. syn-large-vision-fast - Floating, 2× quota
-  83. syn-small-vision-fast - Floating, 2× quota
-  84. syn-ergo-fast - Fast (2× quota)
-  85. syn-glm53-fast - Fast (2× quota)
-  86. syn-glm53-flash-fast - Fast (2× quota)
-  87. syn-ds41-flash-fast - Fast (2× quota)
-  88. syn-ergo - Synthetic Amazon Ergo beta text-only
-  89. syn-glm53 - Synthetic GLM-5.3 beta text-only
-  90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
-  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
-  92. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
+  66. synthetic - Synthetic floating (currently DS V4.1 Flash)
+  67. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
+  68. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  69. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
+  70. syn-qwen38 - Synthetic Qwen3.8-27B vision
+  71. syn-inkling - Synthetic Inkling-2-Mini vision
+  72. synthetic-fast - Fast (2× quota)
+  73. syn-flash-fast - Fast (2× quota)
+  74. syn-kimi-fast - Fast (2× quota)
+  75. syn-qwen-fast - Fast (2× quota)
+  76. syn-qwen38-fast - Fast (2× quota)
+  77. syn-inkling-fast - Fast (2× quota)
+  78. syn-large-text - Floating
+  79. syn-small-text - Floating
+  80. syn-large-vision - Floating
+  81. syn-small-vision - Floating
+  82. syn-large-text-fast - Floating, 2× quota
+  83. syn-small-text-fast - Floating, 2× quota
+  84. syn-large-vision-fast - Floating, 2× quota
+  85. syn-small-vision-fast - Floating, 2× quota
+  86. syn-ergo-fast - Fast (2× quota)
+  87. syn-glm53-fast - Fast (2× quota)
+  88. syn-glm53-flash-fast - Fast (2× quota)
+  89. syn-ds41-flash-fast - Fast (2× quota)
+  90. syn-ergo - Synthetic Amazon Ergo beta text-only
+  91. syn-glm53 - Synthetic GLM-5.3 beta text-only
+  92. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
+  93. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
+  94. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
-  93. local - local qwen3.6-35b-a3b, no quota
-  94. qwen - local qwen3.6-35b-a3b, no quota
-  95. devstral - local Devstral, no quota
-  96. glm-local - local GLM-4.7 Flash, no quota
-  97. qwen-small - local qwen3-4b, no quota
-  98. qwen36 - local qwen3.6-35b-a3b, no quota
-  99. qwen36-27b - local qwen3.6-27b, no quota
+  95. local - local qwen3.6-35b-a3b, no quota
+  96. qwen - local qwen3.6-35b-a3b, no quota
+  97. devstral - local Devstral, no quota
+  98. glm-local - local GLM-4.7 Flash, no quota
+  99. qwen-small - local qwen3-4b, no quota
+  100. qwen36 - local qwen3.6-35b-a3b, no quota
+  101. qwen36-27b - local qwen3.6-27b, no quota
 
-  Choose (1-99), or type model with flags (e.g., 'codex --worktree --loop'): _
+  Choose (1-101), or type model with flags (e.g., 'codex --worktree --loop'): _
 <!-- END GENERATED: create-prompt-parallel-selection-menu -->
 
 After selection:
@@ -351,114 +355,116 @@ If running now, run `npx cclimits --json 2>/dev/null`, summarize current quota s
   1. claude - sub-agent in current context
   2. cc-sonnet - Claude Code CLI Sonnet 5.5
   3. cc-opus - floating Opus alias, currently Opus 5.5
-  4. fable - floating Fable alias, currently Fable 5.2
-  5. fable52 - Fable 5.2 explicit pin, 1M context
-  6. fable51 - Fable 5.1 explicit pin, 1M context
+  4. opus56 - Claude Code CLI Opus 5.6
+  5. sonnet56 - Claude Code CLI Sonnet 5.6
+  6. fable - floating Fable alias, currently Fable 5.2
+  7. fable52 - Fable 5.2 explicit pin, 1M context
+  8. fable51 - Fable 5.1 explicit pin, 1M context
 
   **Codex (OpenAI):** {usage status}
-  7. codex - {X}% used - gpt-5.6-terra standard
-  8. codex-spark - {X}% used - fast/low-cost coding tier
-  9. codex-high - {X}% used - higher reasoning
-  10. codex-xhigh - {X}% used - maximum reasoning
-  11. sol - {X}% used - gpt-6.2-sol frontier tier
-  12. terra - {X}% used - gpt-5.6-terra balanced tier
-  13. luna - {X}% used - gpt-6-luna fast/affordable tier
-  14. astra - {X}% used - gpt-6.3-astra explicit shorthand
-  15. gpt54 - {X}% used - gpt-5.4 explicit shorthand
-  16. gpt54-high - {X}% used - deep reasoning
-  17. gpt54-xhigh - {X}% used - maximum reasoning
-  18. gpt55 - {X}% used - gpt-5.5 explicit shorthand
-  19. gpt55-high - {X}% used - deep reasoning
-  20. gpt55-xhigh - {X}% used - maximum reasoning
-  21. gpt52 - {X}% used - planning, research, analysis
-  22. gpt52-high - {X}% used - deep reasoning
-  23. gpt52-xhigh - {X}% used - maximum reasoning (30+ min tasks)
+  9. codex - {X}% used - gpt-5.6-terra standard
+  10. codex-spark - {X}% used - fast/low-cost coding tier
+  11. codex-high - {X}% used - higher reasoning
+  12. codex-xhigh - {X}% used - maximum reasoning
+  13. sol - {X}% used - gpt-6.2-sol frontier tier
+  14. terra - {X}% used - gpt-5.6-terra balanced tier
+  15. luna - {X}% used - gpt-6-luna fast/affordable tier
+  16. astra - {X}% used - gpt-6.3-astra explicit shorthand
+  17. gpt54 - {X}% used - gpt-5.4 explicit shorthand
+  18. gpt54-high - {X}% used - deep reasoning
+  19. gpt54-xhigh - {X}% used - maximum reasoning
+  20. gpt55 - {X}% used - gpt-5.5 explicit shorthand
+  21. gpt55-high - {X}% used - deep reasoning
+  22. gpt55-xhigh - {X}% used - maximum reasoning
+  23. gpt52 - {X}% used - planning, research, analysis
+  24. gpt52-high - {X}% used - deep reasoning
+  25. gpt52-xhigh - {X}% used - maximum reasoning (30+ min tasks)
 
   **Gemini (Google):** {show each model's usage}
-  24. gemini - {X}% used - 3.8-flash High via Antigravity, default Gemini shorthand
-  25. gemini-high - {X}% used - 2.5-pro
-  26. gemini-xhigh - {X}% used - 3-pro preview
-  27. gemini25pro - {X}% used - 2.5-pro, stable/capable
-  28. gemini25flash - {X}% used - 2.5-flash, fast/cost-effective
-  29. gemini25lite - {X}% used - 2.5-flash-lite, fastest
-  30. gemini3flash - {X}% used - 3-flash explicit
-  31. gemini3pro - {X}% used - 3-pro, most capable
-  32. gemini31pro - {X}% used - 3.1 Pro Preview if available
-  33. gemini37 - {X}% used - 3.8-flash High, default 3.7 Flash alias
-  34. gemini37-high - {X}% used - 3.8-flash High, latest deep reasoning
-  35. gemini37-medium - {X}% used - 3.8-flash Medium, latest balanced Flash
-  36. gemini37-low - {X}% used - 3.8-flash Low, latest fast tier
-  37. argon - {X}% used - Argon High, AGY only
-  38. argon-high - {X}% used - Argon High, AGY only
-  39. argon-medium - {X}% used - Argon Medium, AGY only
-  40. argon-low - {X}% used - Argon Low, AGY only
-  41. carbon - {X}% used - Carbon High, AGY only
-  42. carbon-high - {X}% used - Carbon High, AGY only
-  43. carbon-medium - {X}% used - Carbon Medium, AGY only
-  44. carbon-low - {X}% used - Carbon Low, AGY only
-  45. hydrogen - {X}% used - Hydrogen High, AGY only
-  46. hydrogen-xhigh - {X}% used - Hydrogen XHigh, AGY only
-  47. hydrogen-high - {X}% used - Hydrogen High, AGY only
-  48. hydrogen-medium - {X}% used - Hydrogen Medium, AGY only
-  49. hydrogen-low - {X}% used - Hydrogen Low, AGY only
-  50. neon - {X}% used - Neon High, AGY only
-  51. neon-xhigh - {X}% used - Neon XHigh, AGY only
-  52. neon-high - {X}% used - Neon High, AGY only
-  53. neon-medium - {X}% used - Neon Medium, AGY only
-  54. neon-low - {X}% used - Neon Low, AGY only
-  55. agy - {X}% used - 3.8-flash High, default agy shorthand
+  26. gemini - {X}% used - 3.8-flash High via Antigravity, default Gemini shorthand
+  27. gemini-high - {X}% used - 2.5-pro
+  28. gemini-xhigh - {X}% used - 3-pro preview
+  29. gemini25pro - {X}% used - 2.5-pro, stable/capable
+  30. gemini25flash - {X}% used - 2.5-flash, fast/cost-effective
+  31. gemini25lite - {X}% used - 2.5-flash-lite, fastest
+  32. gemini3flash - {X}% used - 3-flash explicit
+  33. gemini3pro - {X}% used - 3-pro, most capable
+  34. gemini31pro - {X}% used - 3.1 Pro Preview if available
+  35. gemini37 - {X}% used - 3.8-flash High, default 3.7 Flash alias
+  36. gemini37-high - {X}% used - 3.8-flash High, latest deep reasoning
+  37. gemini37-medium - {X}% used - 3.8-flash Medium, latest balanced Flash
+  38. gemini37-low - {X}% used - 3.8-flash Low, latest fast tier
+  39. argon - {X}% used - Argon High, AGY only
+  40. argon-high - {X}% used - Argon High, AGY only
+  41. argon-medium - {X}% used - Argon Medium, AGY only
+  42. argon-low - {X}% used - Argon Low, AGY only
+  43. carbon - {X}% used - Carbon High, AGY only
+  44. carbon-high - {X}% used - Carbon High, AGY only
+  45. carbon-medium - {X}% used - Carbon Medium, AGY only
+  46. carbon-low - {X}% used - Carbon Low, AGY only
+  47. hydrogen - {X}% used - Hydrogen High, AGY only
+  48. hydrogen-xhigh - {X}% used - Hydrogen XHigh, AGY only
+  49. hydrogen-high - {X}% used - Hydrogen High, AGY only
+  50. hydrogen-medium - {X}% used - Hydrogen Medium, AGY only
+  51. hydrogen-low - {X}% used - Hydrogen Low, AGY only
+  52. neon - {X}% used - Neon High, AGY only
+  53. neon-xhigh - {X}% used - Neon XHigh, AGY only
+  54. neon-high - {X}% used - Neon High, AGY only
+  55. neon-medium - {X}% used - Neon Medium, AGY only
+  56. neon-low - {X}% used - Neon Low, AGY only
+  57. agy - {X}% used - 3.8-flash High, default agy shorthand
 
   **Z.AI / OpenCode:** {usage status}
-  56. zai - {X}% used - Z.AI GLM-4.7
-  57. glm5 - {X}% used - Z.AI GLM-5.3 latest alias
-  58. glm52 - {X}% used - Z.AI GLM-5.2 explicit pin
-  59. glm53 - {X}% used - Z.AI GLM-5.3 explicit pin
-  60. flash - {X}% used - Z.AI GLM-5.3-Flash multimodal, 3x quota, reasoning max
-  61. glm53-flash - {X}% used - Z.AI GLM-5.3-Flash versioned alias of flash
-  62. kimi - {X}% used - Kimi K2.5 via OpenCode
-  63. opencode - {X}% used - OpenCode GLM-4.7
+  58. zai - {X}% used - Z.AI GLM-4.7
+  59. glm5 - {X}% used - Z.AI GLM-5.3 latest alias
+  60. glm52 - {X}% used - Z.AI GLM-5.2 explicit pin
+  61. glm53 - {X}% used - Z.AI GLM-5.3 explicit pin
+  62. flash - {X}% used - Z.AI GLM-5.3-Flash multimodal, 3x quota, reasoning max
+  63. glm53-flash - {X}% used - Z.AI GLM-5.3-Flash versioned alias of flash
+  64. kimi - {X}% used - Kimi K2.5 via OpenCode
+  65. opencode - {X}% used - OpenCode GLM-4.7
 
   **Synthetic:** {requests}/{limit} requests
-  64. synthetic - Synthetic floating (currently DS V4.1 Flash)
-  65. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
-  66. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
-  67. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
-  68. syn-qwen38 - Synthetic Qwen3.8-27B vision
-  69. syn-inkling - Synthetic Inkling-2-Mini vision
-  70. synthetic-fast - Fast (2× quota)
-  71. syn-flash-fast - Fast (2× quota)
-  72. syn-kimi-fast - Fast (2× quota)
-  73. syn-qwen-fast - Fast (2× quota)
-  74. syn-qwen38-fast - Fast (2× quota)
-  75. syn-inkling-fast - Fast (2× quota)
-  76. syn-large-text - Floating
-  77. syn-small-text - Floating
-  78. syn-large-vision - Floating
-  79. syn-small-vision - Floating
-  80. syn-large-text-fast - Floating, 2× quota
-  81. syn-small-text-fast - Floating, 2× quota
-  82. syn-large-vision-fast - Floating, 2× quota
-  83. syn-small-vision-fast - Floating, 2× quota
-  84. syn-ergo-fast - Fast (2× quota)
-  85. syn-glm53-fast - Fast (2× quota)
-  86. syn-glm53-flash-fast - Fast (2× quota)
-  87. syn-ds41-flash-fast - Fast (2× quota)
-  88. syn-ergo - Synthetic Amazon Ergo beta text-only
-  89. syn-glm53 - Synthetic GLM-5.3 beta text-only
-  90. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
-  91. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
-  92. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
+  66. synthetic - Synthetic floating (currently DS V4.1 Flash)
+  67. syn-flash - Synthetic floating (currently GLM-4.7-Flash)
+  68. syn-kimi - Synthetic floating (currently Kimi-K3.1-Pro) vision
+  69. syn-qwen - Synthetic floating (currently Inkling-2-Mini) vision
+  70. syn-qwen38 - Synthetic Qwen3.8-27B vision
+  71. syn-inkling - Synthetic Inkling-2-Mini vision
+  72. synthetic-fast - Fast (2× quota)
+  73. syn-flash-fast - Fast (2× quota)
+  74. syn-kimi-fast - Fast (2× quota)
+  75. syn-qwen-fast - Fast (2× quota)
+  76. syn-qwen38-fast - Fast (2× quota)
+  77. syn-inkling-fast - Fast (2× quota)
+  78. syn-large-text - Floating
+  79. syn-small-text - Floating
+  80. syn-large-vision - Floating
+  81. syn-small-vision - Floating
+  82. syn-large-text-fast - Floating, 2× quota
+  83. syn-small-text-fast - Floating, 2× quota
+  84. syn-large-vision-fast - Floating, 2× quota
+  85. syn-small-vision-fast - Floating, 2× quota
+  86. syn-ergo-fast - Fast (2× quota)
+  87. syn-glm53-fast - Fast (2× quota)
+  88. syn-glm53-flash-fast - Fast (2× quota)
+  89. syn-ds41-flash-fast - Fast (2× quota)
+  90. syn-ergo - Synthetic Amazon Ergo beta text-only
+  91. syn-glm53 - Synthetic GLM-5.3 beta text-only
+  92. syn-glm53-flash - Synthetic GLM-5.3-Flash beta vision
+  93. syn-ds41-flash - Synthetic DeepSeek V4.1 Flash 1214 vision
+  94. deepseek - Synthetic DeepSeek V4.1 Flash 1214 (alias of syn-ds41-flash)
 
   **Local:** {usage status}
-  93. local - local qwen3.6-35b-a3b, no quota
-  94. qwen - local qwen3.6-35b-a3b, no quota
-  95. devstral - local Devstral, no quota
-  96. glm-local - local GLM-4.7 Flash, no quota
-  97. qwen-small - local qwen3-4b, no quota
-  98. qwen36 - local qwen3.6-35b-a3b, no quota
-  99. qwen36-27b - local qwen3.6-27b, no quota
+  95. local - local qwen3.6-35b-a3b, no quota
+  96. qwen - local qwen3.6-35b-a3b, no quota
+  97. devstral - local Devstral, no quota
+  98. glm-local - local GLM-4.7 Flash, no quota
+  99. qwen-small - local qwen3-4b, no quota
+  100. qwen36 - local qwen3.6-35b-a3b, no quota
+  101. qwen36-27b - local qwen3.6-27b, no quota
 
-  Choose (1-99), or type model with flags (e.g., 'codex --worktree --loop'): _
+  Choose (1-101), or type model with flags (e.g., 'codex --worktree --loop'): _
 <!-- END GENERATED: create-prompt-sequential-selection-menu -->
 
 After selection:

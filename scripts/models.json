@@ -135,6 +135,102 @@
       }
     },
     {
+      "name": "opus56",
+      "display": "opus56 (Claude Opus 5.6 via Claude Code)",
+      "model_id": "anthropic:claude-opus-5-6",
+      "default_cli": "claude",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": "claude-opus-5-6",
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "stdin",
+      "command": [
+        "claude",
+        "--print",
+        "--no-session-persistence",
+        "--output-format",
+        "text",
+        "--input-format",
+        "text",
+        "--permission-mode",
+        "dontAsk",
+        "--model",
+        "claude-opus-5-6"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "claude"
+        ],
+        "force_direct_opencode": false,
+        "google": false,
+        "synthetic": false
+      },
+      "docs": {
+        "family": "Claude",
+        "cli_label": "claude",
+        "actual_model": "claude-opus-5-6 (Claude Opus 5.6)",
+        "option_description": "Claude Code CLI Opus 5.6",
+        "reference_cli": "claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-opus-5-6",
+        "reference_description": "Claude Code CLI Opus 5.6 runs",
+        "readme_section": "Claude",
+        "readme_model": "claude-opus-5-6 (Opus 5.6)",
+        "best_for": "Claude Code CLI Opus 5.6 runs",
+        "prompt_description": "Claude Code CLI Opus 5.6",
+        "menu_note": "Claude Code CLI Opus 5.6",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
+      "name": "sonnet56",
+      "display": "sonnet56 (Claude Sonnet 5.6 via Claude Code)",
+      "model_id": "anthropic:claude-sonnet-5-6",
+      "default_cli": "claude",
+      "supports_codex_reasoning": false,
+      "codex_profile": null,
+      "claude_model_flag": "claude-sonnet-5-6",
+      "alias_of": null,
+      "default_variant": null,
+      "env": {},
+      "stdin_mode": "stdin",
+      "command": [
+        "claude",
+        "--print",
+        "--no-session-persistence",
+        "--output-format",
+        "text",
+        "--input-format",
+        "text",
+        "--permission-mode",
+        "dontAsk",
+        "--model",
+        "claude-sonnet-5-6"
+      ],
+      "routing": {
+        "cli_overrides": [
+          "claude"
+        ],
+        "force_direct_opencode": false,
+        "google": false,
+        "synthetic": false
+      },
+      "docs": {
+        "family": "Claude",
+        "cli_label": "claude",
+        "actual_model": "claude-sonnet-5-6 (Claude Sonnet 5.6)",
+        "option_description": "Claude Code CLI Sonnet 5.6",
+        "reference_cli": "claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-sonnet-5-6",
+        "reference_description": "Claude Code CLI Sonnet 5.6 runs",
+        "readme_section": "Claude",
+        "readme_model": "claude-sonnet-5-6 (Sonnet 5.6)",
+        "best_for": "Claude Code CLI Sonnet 5.6 runs",
+        "prompt_description": "Claude Code CLI Sonnet 5.6",
+        "menu_note": "Claude Code CLI Sonnet 5.6",
+        "include_in_prompt_guides": true
+      }
+    },
+    {
       "name": "fable",
       "display": "fable (Claude Fable 5.2 via Claude Code — floating alias)",
       "model_id": "anthropic:fable",

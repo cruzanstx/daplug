@@ -2,6 +2,10 @@
 
 All notable changes to daplug are documented here.
 
+## [0.40.27] - 2026-12-21
+
+- Add opt-in Claude Code routes `opus56` (Claude Opus 5.6) and `sonnet56` (Claude Sonnet 5.6). Existing aliases and defaults are unchanged.
+
 ## [0.40.26] - 2026-12-15
 
 - Retarget `deepseek`, `syn-ds41-flash` and `syn-ds41-flash-fast` to DeepSeek V4.1 Flash 1214. Keep Synthetic Large Text floating and remove the outdated version from its labels.

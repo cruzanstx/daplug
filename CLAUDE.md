@@ -161,6 +161,8 @@ Location: `{git_root}/prompts/` (active) and `{git_root}/prompts/completed/` (ar
 | `claude` | subagent | Claude Code Task subagent (configured in Claude Code) |
 | `cc-sonnet` | claude | claude-sonnet-5-5 (Claude Sonnet 5.5) |
 | `cc-opus` | claude | opus (currently Claude Opus 5.5; floating Claude Code alias) |
+| `opus56` | claude | claude-opus-5-6 (Claude Opus 5.6) |
+| `sonnet56` | claude | claude-sonnet-5-6 (Claude Sonnet 5.6) |
 | `fable` | claude | fable (currently Claude Fable 5.2; floating Claude Code alias) |
 | `fable52` | claude | claude-fable-5-2 (Fable 5.2 explicit pin, 1M context, 128K max output) |
 | `fable51` | claude | claude-fable-5-1 (Fable 5.1 explicit pin, 1M context, 128K max output) |

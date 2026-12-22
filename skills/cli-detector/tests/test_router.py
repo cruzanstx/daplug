@@ -1174,6 +1174,8 @@ class TestClaudeModel:
         [
             ("cc-sonnet", "claude-sonnet-5-5"),
             ("cc-opus", "opus"),
+            ("opus56", "claude-opus-5-6"),
+            ("sonnet56", "claude-sonnet-5-6"),
         ],
     )
     def test_cc_models_force_model_selection(self, full_cache, shorthand, expected_model):

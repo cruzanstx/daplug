@@ -716,6 +716,8 @@ EXPECTED_MODEL_KEYS = [
     "claude",
     "cc-sonnet",
     "cc-opus",
+    "opus56",
+    "sonnet56",
     "fable",
     "fable52",
     "fable51",

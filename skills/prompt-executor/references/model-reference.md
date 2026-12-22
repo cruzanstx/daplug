@@ -10,6 +10,8 @@
 | claude | (Task subagent) | Complex reasoning in current Claude Code context |
 | cc-sonnet | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-sonnet-5-5 | Claude Code CLI Sonnet 5.5 runs |
 | cc-opus | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model opus | Claude Code CLI Opus runs |
+| opus56 | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-opus-5-6 | Claude Code CLI Opus 5.6 runs |
+| sonnet56 | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-sonnet-5-6 | Claude Code CLI Sonnet 5.6 runs |
 | fable | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model fable | Floating Claude Code Fable alias (currently Fable 5.2) |
 | fable52 | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-fable-5-2 | Explicit Fable 5.2 pin via Claude Code CLI |
 | fable51 | claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-fable-5-1 | Explicit Fable 5.1 pin via Claude Code CLI |

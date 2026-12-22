@@ -9,6 +9,8 @@ All available models for /daplug:run-prompt --model:
 - `claude` - Claude Code Task subagent (default, current context)
 - `cc-sonnet` - Claude Code CLI Sonnet 5.5
 - `cc-opus` - Claude Code CLI Opus alias (currently Opus 5.5; floats with Claude Code)
+- `opus56` - Claude Code CLI Opus 5.6
+- `sonnet56` - Claude Code CLI Sonnet 5.6
 - `fable` - Claude Code CLI Fable alias (currently Fable 5.2; floats with Claude Code)
 - `fable52` - Claude Code CLI Fable 5.2 explicit pin (claude-fable-5-2, 1M context)
 - `fable51` - Claude Code CLI Fable 5.1 explicit pin (claude-fable-5-1, 1M context)

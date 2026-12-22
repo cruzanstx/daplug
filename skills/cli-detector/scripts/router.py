@@ -458,6 +458,14 @@ _SHORTHAND: dict[str, _ModelRequest] = {
         force_cli="claude",
         strict_cli=True,
     ),
+    "opus56": _ModelRequest(
+        "opus56", family="anthropic", model_id="anthropic:claude-opus-5-6",
+        force_cli="claude", strict_cli=True,
+    ),
+    "sonnet56": _ModelRequest(
+        "sonnet56", family="anthropic", model_id="anthropic:claude-sonnet-5-6",
+        force_cli="claude", strict_cli=True,
+    ),
     "fable": _ModelRequest(
         "fable",
         family="anthropic",

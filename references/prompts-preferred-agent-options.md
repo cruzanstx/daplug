@@ -6,6 +6,8 @@
 - `claude` - Claude Code Task subagent (default, current context)
 - `cc-sonnet` - Claude Code CLI Sonnet 5.5
 - `cc-opus` - Claude Code CLI Opus alias (currently Opus 5.5)
+- `opus56` - Claude Code CLI Opus 5.6
+- `sonnet56` - Claude Code CLI Sonnet 5.6
 - `fable` - Claude Code CLI Fable alias (currently Fable 5.2, 1M context)
 - `fable52` - Claude Code CLI Fable 5.2 explicit pin (claude-fable-5-2, always-on adaptive thinking)
 - `fable51` - Claude Code CLI Fable 5.1 explicit pin (claude-fable-5-1, adaptive thinking)
@@ -26,9 +28,9 @@
 - `gpt52` - OpenAI GPT-5.2 (planning, research, analysis)
 - `gpt52-high` - OpenAI GPT-5.2 with high reasoning effort
 - `gpt52-xhigh` - OpenAI GPT-5.2 with xhigh reasoning (30+ min tasks)
+- Google shorthands prefer Antigravity CLI (`agy`) when healthy and fall back to legacy `gemini`; `argon*`, `carbon*`, `neon*` and `hydrogen*` are AGY-only.
 - `gemini` - Gemini 3.8 Flash (High reasoning) via Antigravity (default Gemini shorthand)
 - `gemini-high` - Gemini 2.5 Pro
-- Google shorthands prefer Antigravity CLI (`agy`) when healthy and fall back to legacy `gemini`; `argon*`, `carbon*`, `neon*` and `hydrogen*` are AGY-only.
 - `gemini-xhigh` - Gemini 3 Pro Preview
 - `gemini25pro` - Gemini 2.5 Pro (explicit shorthand)
 - `gemini25flash` - Gemini 2.5 Flash
