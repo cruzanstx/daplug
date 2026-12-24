@@ -447,7 +447,7 @@ _SHORTHAND: dict[str, _ModelRequest] = {
         "cc-sonnet",
         family="anthropic",
         # Pin the published ID so this shorthand does not depend on the CLI's floating alias.
-        model_id="anthropic:claude-sonnet-5-5",
+        model_id="anthropic:claude-sonnet-5-6",
         force_cli="claude",
         strict_cli=True,
     ),

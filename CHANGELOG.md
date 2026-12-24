@@ -2,6 +2,10 @@
 
 All notable changes to daplug are documented here.
 
+## [0.40.28] - 2026-12-23
+
+- Update `cc-sonnet` from Claude Sonnet 5.5 to `claude-sonnet-5-6`, matching `sonnet56`. Keep `cc-opus` on the floating `opus` alias and leave the default `claude` route unchanged.
+
 ## [0.40.27] - 2026-12-21
 
 - Add opt-in Claude Code routes `opus56` (Claude Opus 5.6) and `sonnet56` (Claude Sonnet 5.6). Existing aliases and defaults are unchanged.

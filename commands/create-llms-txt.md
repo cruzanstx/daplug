@@ -475,7 +475,7 @@ If user chooses #1:
 <!-- BEGIN GENERATED: create-llms-selection-menu -->
   **Claude:** {usage status}
   1. claude - sub-agent in current context
-  2. cc-sonnet - Claude Code CLI Sonnet 5.5
+  2. cc-sonnet - Claude Code CLI Sonnet 5.6
   3. cc-opus - floating Opus alias, currently Opus 5.5
   4. opus56 - Claude Code CLI Opus 5.6
   5. sonnet56 - Claude Code CLI Sonnet 5.6

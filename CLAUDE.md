@@ -159,7 +159,7 @@ Location: `{git_root}/prompts/` (active) and `{git_root}/prompts/completed/` (ar
 | Shorthand | CLI | Actual Model |
 |-----------|-----|--------------|
 | `claude` | subagent | Claude Code Task subagent (configured in Claude Code) |
-| `cc-sonnet` | claude | claude-sonnet-5-5 (Claude Sonnet 5.5) |
+| `cc-sonnet` | claude | claude-sonnet-5-6 (Claude Sonnet 5.6) |
 | `cc-opus` | claude | opus (currently Claude Opus 5.5; floating Claude Code alias) |
 | `opus56` | claude | claude-opus-5-6 (Claude Opus 5.6) |
 | `sonnet56` | claude | claude-sonnet-5-6 (Claude Sonnet 5.6) |

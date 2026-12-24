@@ -1172,7 +1172,7 @@ class TestClaudeModel:
     @pytest.mark.parametrize(
         "shorthand,expected_model",
         [
-            ("cc-sonnet", "claude-sonnet-5-5"),
+            ("cc-sonnet", "claude-sonnet-5-6"),
             ("cc-opus", "opus"),
             ("opus56", "claude-opus-5-6"),
             ("sonnet56", "claude-sonnet-5-6"),

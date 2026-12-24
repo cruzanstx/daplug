@@ -4,7 +4,7 @@
 
 <!-- BEGIN GENERATED: preferred-agent-options -->
 - `claude` - Claude Code Task subagent (default, current context)
-- `cc-sonnet` - Claude Code CLI Sonnet 5.5
+- `cc-sonnet` - Claude Code CLI Sonnet 5.6
 - `cc-opus` - Claude Code CLI Opus alias (currently Opus 5.5)
 - `opus56` - Claude Code CLI Opus 5.6
 - `sonnet56` - Claude Code CLI Sonnet 5.6

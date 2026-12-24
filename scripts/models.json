@@ -40,12 +40,12 @@
     },
     {
       "name": "cc-sonnet",
-      "display": "cc-sonnet (Claude Sonnet 5.5 via Claude Code)",
-      "model_id": "anthropic:claude-sonnet-5-5",
+      "display": "cc-sonnet (Claude Sonnet 5.6 via Claude Code)",
+      "model_id": "anthropic:claude-sonnet-5-6",
       "default_cli": "claude",
       "supports_codex_reasoning": false,
       "codex_profile": null,
-      "claude_model_flag": "claude-sonnet-5-5",
+      "claude_model_flag": "claude-sonnet-5-6",
       "alias_of": null,
       "default_variant": null,
       "env": {},
@@ -61,7 +61,7 @@
         "--permission-mode",
         "dontAsk",
         "--model",
-        "claude-sonnet-5-5"
+        "claude-sonnet-5-6"
       ],
       "routing": {
         "cli_overrides": [
@@ -74,15 +74,15 @@
       "docs": {
         "family": "Claude",
         "cli_label": "claude",
-        "actual_model": "claude-sonnet-5-5 (Claude Sonnet 5.5)",
-        "option_description": "Claude Code CLI Sonnet 5.5",
-        "reference_cli": "claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-sonnet-5-5",
-        "reference_description": "Claude Code CLI Sonnet 5.5 runs",
+        "actual_model": "claude-sonnet-5-6 (Claude Sonnet 5.6)",
+        "option_description": "Claude Code CLI Sonnet 5.6",
+        "reference_cli": "claude --print --no-session-persistence --output-format text --input-format text --permission-mode dontAsk --model claude-sonnet-5-6",
+        "reference_description": "Claude Code CLI Sonnet 5.6 runs",
         "readme_section": "Claude",
-        "readme_model": "claude-sonnet-5-5 (Sonnet 5.5)",
-        "best_for": "Claude Code CLI Sonnet 5.5 runs",
-        "prompt_description": "Claude Code CLI Sonnet 5.5",
-        "menu_note": "Claude Code CLI Sonnet 5.5",
+        "readme_model": "claude-sonnet-5-6 (Sonnet 5.6)",
+        "best_for": "Claude Code CLI Sonnet 5.6 runs",
+        "prompt_description": "Claude Code CLI Sonnet 5.6",
+        "menu_note": "Claude Code CLI Sonnet 5.6",
         "include_in_prompt_guides": true
       }
     },

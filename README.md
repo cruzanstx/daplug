@@ -673,7 +673,7 @@ These tables are generated from `scripts/models.json`.
 | Shorthand | Model | Best For |
 |-----------|-------|----------|
 | `claude` | claude | Complex reasoning in current Claude Code context |
-| `cc-sonnet` | claude-sonnet-5-5 (Sonnet 5.5) | Claude Code CLI Sonnet 5.5 runs |
+| `cc-sonnet` | claude-sonnet-5-6 (Sonnet 5.6) | Claude Code CLI Sonnet 5.6 runs |
 | `cc-opus` | opus (currently Opus 5.5; floating alias) | Claude Code CLI Opus runs |
 | `opus56` | claude-opus-5-6 (Opus 5.6) | Claude Code CLI Opus 5.6 runs |
 | `sonnet56` | claude-sonnet-5-6 (Sonnet 5.6) | Claude Code CLI Sonnet 5.6 runs |

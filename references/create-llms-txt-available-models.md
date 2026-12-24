@@ -7,7 +7,7 @@ All available models for /daplug:run-prompt --model:
 
 **Claude Family:** (check: `claude.five_hour.used`, `claude.seven_day.used`)
 - `claude` - Claude Code Task subagent (default, current context)
-- `cc-sonnet` - Claude Code CLI Sonnet 5.5
+- `cc-sonnet` - Claude Code CLI Sonnet 5.6
 - `cc-opus` - Claude Code CLI Opus alias (currently Opus 5.5; floats with Claude Code)
 - `opus56` - Claude Code CLI Opus 5.6
 - `sonnet56` - Claude Code CLI Sonnet 5.6
